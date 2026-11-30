@@ -54,116 +54,10 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Karneval der Käfer: Kreativ verweilen Fünfliber-Werkstatt
-DTSTART;TZID=Europe/Zurich:20261129T100000
-DTEND;TZID=Europe/Zurich:20261129T170000
-DTSTAMP:20261129T130345Z
-UID:creaviva-14498-202611291000@agenda-familles-berne
-DESCRIPTION:Gepunktet\, gestreift oder mit ganz vielen Beinchen? Mit versc
- hiedenen Stempeln lassen wir im November kleine Käfer entstehen\, die sic
- h Schicht für Schicht zu einer fröhlichen Krabbelgesellschaft… Täglic
- h zwischen 10:00–17:00 · Loft im Creaviva\nSource : Creaviva (Zentrum P
- aul Klee)\nhttps://zpk.org/de/kreativ-verweilen/karneval-der-kaefer
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/kreativ-verweilen/karneval-der-kaefer
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tiergeschichten aus dem Naturlabor
-DTSTART;TZID=Europe/Zurich:20261129T133000
-DTEND;TZID=Europe/Zurich:20261129T141000
-DTSTAMP:20261129T130345Z
-UID:mqb-tiergeschichten-aus-dem-naturlabor-202611291330@agenda-familles-be
- rne
-DESCRIPTION:Was für ein Theater in unserem Naturlabor! Das Forschungsteam
-  Nin und Phora (Carlo Segginger und Kathrin Fischer) wird durch einen magi
- schen Duft in eine Mikrowelt katapultiert. Dort erleben die…\nSource : M
- useumsQuartier Bern\nhttps://www.mqb.ch/en/agenda/tiergeschichten-aus-dem-
- naturlabor
-LOCATION:The Natural History Museum of Bern\, Bernastrasse 15\, 3005 Bern
-URL:https://www.mqb.ch/en/agenda/tiergeschichten-aus-dem-naturlabor
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vogelperspektive: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20261129T140000
-DTEND;TZID=Europe/Zurich:20261129T150000
-DTSTAMP:20261129T130345Z
-UID:creaviva-14208-202611291400@agenda-familles-berne
-DESCRIPTION:Wir schneiden biomorphe Formen aus Seidenpapier aus und schich
- ten Lage für Lage übereinander. Ein Park entsteht mit eigenen Wegen\, B
- äumen\, Teichen und allem\, was darin Platz findet. Atelier 1\nSource : C
- reaviva (Zentrum Paul Klee)\nhttps://zpk.org/de/workshop/vogelperspektive
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/vogelperspektive
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pica & Poco
-DTSTART;TZID=Europe/Zurich:20261129T140000
-DTEND;TZID=Europe/Zurich:20261129T150000
-DTSTAMP:20261129T130345Z
-UID:eventfrog-7523690572986483479@agenda-familles-berne
-DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
- n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
-  ganze Familie. Von und mit Livia Franz und Markus Maria Enggist.\nSource 
- : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater
- /pica-poco-bern-7523690572986483479.html
-LOCATION:Theater Matte\, Mattenenge 1\, 3011 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/pica-poc
- o-bern-7523690572986483479.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vogelperspektive: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20261129T160000
-DTEND;TZID=Europe/Zurich:20261129T170000
-DTSTAMP:20261129T130345Z
-UID:creaviva-14208-202611291600@agenda-familles-berne
-DESCRIPTION:Wir schneiden biomorphe Formen aus Seidenpapier aus und schich
- ten Lage für Lage übereinander. Ein Park entsteht mit eigenen Wegen\, B
- äumen\, Teichen und allem\, was darin Platz findet. Atelier 1\nSource : C
- reaviva (Zentrum Paul Klee)\nhttps://zpk.org/de/workshop/vogelperspektive
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/vogelperspektive
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Samichlous-Auszug aus dem Zytglogge
-DTSTART;TZID=Europe/Zurich:20261129T164500
-DTEND;TZID=Europe/Zurich:20261129T173000
-DTSTAMP:20261129T130345Z
-UID:eventfrog-7521102083136689905@agenda-familles-berne
-DESCRIPTION:Jährlich begrüsst der Oberchlaus die Besucher mit einer Gesc
- hichte. Mit dem fünften Glockenschlag ziehen ca. 15 Samichlous- und Schmu
- tzli-Paare aus dem Zytglogge aus und mischen sich unter das Volk.\nSource 
- : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienveran
- staltungen/samichlous-auszug-aus-dem-zytglogge-bern-7521102083136689905.ht
- ml
-LOCATION:Kramgasse\, Kramgasse\, 3011 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltunge
- n/samichlous-auszug-aus-dem-zytglogge-bern-7521102083136689905.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ISBerne kennenlernen – Open Morning für Familien
-DTSTART;TZID=Europe/Zurich:20261130T093000
-DTEND;TZID=Europe/Zurich:20261130T110000
-DTSTAMP:20261129T130345Z
-UID:eventfrog-7505589300311905460@agenda-familles-berne
-DESCRIPTION:Bei unserem Open Morning entdecken Familien unsere Bildungsang
- ebote für Kinder und Jugendliche von 3 bis 18 Jahren und erleben den Schu
- lalltag auf unserem Campus in Gümligen.\nSource : Eventfrog\nhttps://even
- tfrog.ch/de/p/kinderveranstaltungen/familienveranstaltungen/isberne-kennen
- lernen-open-morning-fuer-familien-guemligen-7505589300311905460.html
-LOCATION:International School of Berne\, Allmendingenweg 9\, 3073 Gümlige
- n 
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltunge
- n/isberne-kennenlernen-open-morning-fuer-familien-guemligen-75055893003119
- 05460.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pokémon Tauschbörse
 DTSTART;TZID=Europe/Zurich:20261202T140000
 DTEND;TZID=Europe/Zurich:20261202T160000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:mueze-pokemon-tauschboerse-02-12-2026-1400@agenda-familles-berne
 DESCRIPTION:Komm und schnapp sie dir!\nSource : MüZe Muri-Gümligen\nhttp
  s://www.mueze-muri-guemligen.ch/veranstaltungen/pokemon-tauschboerse-02-12
@@ -177,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:Märlihuus
 DTSTART;TZID=Europe/Zurich:20261202T140000
 DTEND;TZID=Europe/Zurich:20261202T153000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7515794771371130829@agenda-familles-berne
 DESCRIPTION:Schauspielerin Prisca Saxer erzählt Geschichten für Kleine\,
   Halb-Starke und Möchte-Gern-Grosse und zaubert ihnen warme Ohren und gro
@@ -191,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:Märchen und Zeichnen
 DTSTART;TZID=Europe/Zurich:20261202T143000
 DTEND;TZID=Europe/Zurich:20261202T153000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:mueze-maerchen-und-zeichnen-02-12-2026-1430@agenda-familles-berne
 DESCRIPTION:Tauche ein in die Welt der Geschichten! Zuerst lauschen wir sp
  annenden Märli und dann geht die Reise weiter und du darfst mit Farbstift
@@ -208,7 +102,7 @@ SUMMARY:Atelier bilingue / zweisprachiger Workshop: Reise in die Freiheit:
   Workshop s'aMUSÉE !
 DTSTART;TZID=Europe/Zurich:20261202T143000
 DTEND;TZID=Europe/Zurich:20261202T160000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:kmb-14202-202612021430@agenda-familles-berne
 DESCRIPTION:Rejoins-nous dans le monde passionnant de l’art et découvre
   les artistes et les histoires derrière leurs œuvres.\nSource : Kunstmus
@@ -222,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Märli auf dem Münsterturm
 DTSTART;TZID=Europe/Zurich:20261202T143000
 DTEND;TZID=Europe/Zurich:20261202T160000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7432775166084572745@agenda-familles-berne
 DESCRIPTION:Märli auf dem Münsterturm - Kindergeschichten mit Brigitte H
  irsig\nSource : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen
@@ -236,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:La Grenouille: «Schlafen Fische?»
 DTSTART;TZID=Europe/Zurich:20261202T160000
 DTEND;TZID=Europe/Zurich:20261202T170000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7523784444437639516@agenda-familles-berne
 DESCRIPTION:Sannas kleiner Bruder Emil ist gestorben. Ist der Tod wirklich
   Schlafes Bruder? Ein Theatersolo über die grossen\, kleinen\, letzten Fr
@@ -251,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Samichlaus
 DTSTART;TZID=Europe/Zurich:20261204T093000
 DTEND;TZID=Europe/Zurich:20261204T103000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:mueze-samichlaus-04-12-2026-0930@agenda-familles-berne
 DESCRIPTION:Der Samichlaus besucht uns in der TreffPunkt MüZe Cafeteria! 
  Gemeinsam verbringen wir einen schönen Morgen bei Gritibänzduft während
@@ -267,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:Festliche Fotos im TreffPunkt MüZe
 DTSTART;TZID=Europe/Zurich:20261204T093000
 DTEND;TZID=Europe/Zurich:20261204T113000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:mueze-festliche-fotos-im-treffpunkt-mueze-04-12-2026-0930@agenda-famil
  les-berne
 DESCRIPTION:Lasst eure Kinder professionell von Frauke Supersaxo fotografi
@@ -283,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:Festliche Fotos im TreffPunkt MüZe
 DTSTART;TZID=Europe/Zurich:20261204T150000
 DTEND;TZID=Europe/Zurich:20261204T170000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:mueze-festliche-fotos-im-treffpunkt-mueze-04-12-2026-2-1500@agenda-fam
  illes-berne
 DESCRIPTION:Lasst eure Kinder professionell von Frauke Supersaxo fotografi
@@ -299,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:NPZ Chlousetag
 DTSTART;TZID=Europe/Zurich:20261204T160000
 DTEND;TZID=Europe/Zurich:20261204T213000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7526961894101405020@agenda-familles-berne
 DESCRIPTION:Ein Fest für die ganze (NPZ) Familie\nSource : Eventfrog\nhtt
  ps://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltungen/npz-c
@@ -312,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:Gemeinsames Singen in der Aula
 DTSTART;TZID=Europe/Zurich:20261204T181500
 DTEND;TZID=Europe/Zurich:20261204T191500
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7498310638147491296@agenda-familles-berne
 DESCRIPTION:Gemeinsam singen wir Weihnachtslieder in der Aula. Begleitung 
  am Klavier durch Lucas Hauser.\nSource : Eventfrog\nhttps://eventfrog.ch/d
@@ -326,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Märchentheater im Psychomotorik-Raum
 DTSTART;TZID=Europe/Zurich:20261204T181500
 DTEND;TZID=Europe/Zurich:20261204T191500
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7498313272128489790@agenda-familles-berne
 DESCRIPTION:Tauche ein in die Märchenwelt. Gespielt und musiziert von ver
  schiedenen Lehrpersonen.\nSource : Eventfrog\nhttps://eventfrog.ch/de/p/ki
@@ -340,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:Gemeinsames Singen in der Aula
 DTSTART;TZID=Europe/Zurich:20261204T181500
 DTEND;TZID=Europe/Zurich:20261204T191500
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7498299149315492114@agenda-familles-berne
 DESCRIPTION:Gemeinsam singen wir Weihnachtslieder in der Aula. Begleitung 
  am Klavier durch Lucas Hauser.\nSource : Eventfrog\nhttps://eventfrog.ch/d
@@ -354,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:La Grenouille: «Schlafen Fische?»
 DTSTART;TZID=Europe/Zurich:20261204T190000
 DTEND;TZID=Europe/Zurich:20261204T200000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7523784536557152023@agenda-familles-berne
 DESCRIPTION:Sannas kleiner Bruder Emil ist gestorben. Ist der Tod wirklich
   Schlafes Bruder? Ein Theatersolo über die grossen\, kleinen\, letzten Fr
@@ -369,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261205T110000
 DTEND;TZID=Europe/Zurich:20261205T120000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7523690386281221444@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -384,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:Gewürznelken und Tannenduft
 DTSTART;TZID=Europe/Zurich:20261205T140000
 DTEND;TZID=Europe/Zurich:20261205T180000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:boga-gewuerznelken_und_tannenduft_0512-202612051400@agenda-familles-be
  rne
 DESCRIPTION:Weihnachten lockt schon bald mit besinnlichem Duft und Kerzens
@@ -400,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261205T140000
 DTEND;TZID=Europe/Zurich:20261205T150000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7523690912569934827@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -415,7 +309,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261205T150000
 DTEND;TZID=Europe/Zurich:20261205T160000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:buehnenbern-schneekonigin-202612051500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -428,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T120000
 DTEND;TZID=Europe/Zurich:20261206T132000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521874496065651453@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -441,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T123000
 DTEND;TZID=Europe/Zurich:20261206T135000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521874748957049730@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -454,7 +348,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T133000
 DTEND;TZID=Europe/Zurich:20261206T145000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521875123218955414@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -467,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T140000
 DTEND;TZID=Europe/Zurich:20261206T152000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521875338567129123@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -480,7 +374,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T150000
 DTEND;TZID=Europe/Zurich:20261206T162000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521875607405205984@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -493,7 +387,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T153000
 DTEND;TZID=Europe/Zurich:20261206T165000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521875728519939510@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -506,7 +400,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T163000
 DTEND;TZID=Europe/Zurich:20261206T175000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521875872430722854@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -519,7 +413,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T170000
 DTEND;TZID=Europe/Zurich:20261206T182000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7521876026588183420@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -532,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261206T180000
 DTEND;TZID=Europe/Zurich:20261206T190000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:buehnenbern-schneekonigin-202612061800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -545,7 +439,7 @@ BEGIN:VEVENT
 SUMMARY:KREALINO – Kinderbasteln
 DTSTART;TZID=Europe/Zurich:20261209T140000
 DTEND;TZID=Europe/Zurich:20261209T160000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:mueze-krealino-kinderbasteln-09-12-2026-1400@agenda-familles-berne
 DESCRIPTION:Basteln für die Kleinen von 2-6 Jahren. 5 Franken pro Kind\, 
  inklusive einem kleinen Zvieri.\nSource : MüZe Muri-Gümligen\nhttps://ww
@@ -560,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:Geschichten vor Kunst: Workshop KunstSpatz
 DTSTART;TZID=Europe/Zurich:20261209T143000
 DTEND;TZID=Europe/Zurich:20261209T154500
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:kmb-1305-202612091430@agenda-familles-berne
 DESCRIPTION:Freuen Sie sich auf lebhaft erzählte Geschichten vor Kunstwer
  ken\, gefolgt vom gemeinsamen Gestalten im Atelier. Der KunstSpatz platzie
@@ -573,7 +467,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261209T180000
 DTEND;TZID=Europe/Zurich:20261209T190000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:buehnenbern-schneekonigin-202612091800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -586,7 +480,7 @@ BEGIN:VEVENT
 SUMMARY:5.- Bastelstunde: Weihnachtsbaum (3006 Bern)
 DTSTART;TZID=Europe/Zurich:20261210T153000
 DTEND;TZID=Europe/Zurich:20261210T163000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7506328247799391526@agenda-familles-berne
 DESCRIPTION:Basteln und Geschichten hören: Kinder gestalten kreative Werk
  e aus verschiedensten Materialien\, begleitet von Stephanie. Empfohlen ab 
@@ -601,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:Kids Day- Ein Coiffeurerlebnis für Kinder
 DTSTART;TZID=Europe/Zurich:20261211T100000
 DTEND;TZID=Europe/Zurich:20261211T170000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7532490873164053235@agenda-familles-berne
 DESCRIPTION:Kinder von 2 bis 8 Jahren erhalten Haarschnitt und geniessen l
  ustige Aktivitäten sowie eine Snackbar bei diesem Anlass.\nSource : Event
@@ -616,7 +510,7 @@ BEGIN:VEVENT
 SUMMARY:Kunst-Tour für Kinder: Workshop Artur
 DTSTART;TZID=Europe/Zurich:20261212T101500
 DTEND;TZID=Europe/Zurich:20261212T121500
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:kmb-1255-202612121015@agenda-familles-berne
 DESCRIPTION:Erkunde gemeinsam mit anderen Kindern und Jugendlichen Kunst i
  m Museum sowie im öffentlichen Raum und gestalte selbst kreativ mit. Im A
@@ -629,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:Zauberlaterne im Pathé Westside
 DTSTART;TZID=Europe/Zurich:20261212T104500
 DTEND;TZID=Europe/Zurich:20261212T123000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7529585159475041192@agenda-familles-berne
 DESCRIPTION:Die Zauberlaterne ist ein Filmklub für Kinder von 6 bis 12 Ja
  hren. Hier entdecken sie – ohne ihre Eltern\, aber in Begleitung verantw
@@ -644,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:Kinderführung mit allen Sinnen
 DTSTART;TZID=Europe/Zurich:20261212T110000
 DTEND;TZID=Europe/Zurich:20261212T120000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:buehnenbern-58261-202612121100@agenda-familles-berne
 DESCRIPTION:Bühnen Bern bietet verschiedene Führungen an\, die einen Bli
  ck hinter die Kulissen ermöglichen und die Arbeit unseres Vierspartenhaus
@@ -657,7 +551,7 @@ BEGIN:VEVENT
 SUMMARY:KIDS DISCO - CHRISTMAS EDITION @LE PORTIER\, BERN
 DTSTART;TZID=Europe/Zurich:20261212T140000
 DTEND;TZID=Europe/Zurich:20261212T180000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7523363827817124226@agenda-familles-berne
 DESCRIPTION:Kinder feiern zu Weihnachtsliedern mit Spielen\, Tattoos\, Gli
  tzer und Unterhaltung in einer festlichen Disco voller Zauber.\nSource : E
@@ -673,7 +567,7 @@ BEGIN:VEVENT
 SUMMARY:MUETIG SY – 3 Märchen\, 3 Lieder\, 3 Bilder
 DTSTART;TZID=Europe/Zurich:20261212T143000
 DTEND;TZID=Europe/Zurich:20261212T153000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7523394198218742608@agenda-familles-berne
 DESCRIPTION:Plattentaufe mit drei Märchen\, drei Liedern und drei Bildern
  : Erzählkunst mit musikalischer Begleitung.\nSource : Eventfrog\nhttps://
@@ -688,7 +582,7 @@ BEGIN:VEVENT
 SUMMARY:Новогодний праздник для детей
 DTSTART;TZID=Europe/Zurich:20261213T140000
 DTEND;TZID=Europe/Zurich:20261213T163000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7526028177635839952@agenda-familles-berne
 DESCRIPTION:Новогодний праздник с музыкой\, ве
  сельем и сказочными приключениями для д
@@ -702,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:ART MINI – Kleine Bühne VISAVIS
 DTSTART;TZID=Europe/Zurich:20261213T150000
 DTEND;TZID=Europe/Zurich:20261213T160000
-DTSTAMP:20261129T130345Z
+DTSTAMP:20261130T150034Z
 UID:eventfrog-7523397618547852612@agenda-familles-berne
 DESCRIPTION:Karton wird zum Spielgefährten: Die Kleinsten und ihre Beglei
  tpersonen erkunden gemeinsam neue Formen\, Klänge und Möglichkeiten.\nSo

@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-11-29T14:03+01:00",
+  "mis_a_jour": "2026-11-30T16:00+01:00",
   "sources": [
     {
       "nom": "Kornhausbibliotheken",
@@ -9,12 +9,12 @@
     {
       "nom": "Creaviva (Zentrum Paul Klee)",
       "ok": true,
-      "nb": 49
+      "nb": 44
     },
     {
       "nom": "MuseumsQuartier Bern",
       "ok": true,
-      "nb": 4
+      "nb": 2
     },
     {
       "nom": "Yehudi Menuhin Forum",
@@ -33,8 +33,8 @@
     },
     {
       "nom": "Schlachthaus Theater",
-      "ok": true,
-      "nb": 0
+      "ok": false,
+      "erreur": "HTTPSConnectionPool(host='www.schlachthaus.ch', port=443): Max retries exceeded with url: /de/programm/shows/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
     },
     {
       "nom": "Tierpark Bern",
@@ -44,7 +44,7 @@
     {
       "nom": "Naturhistorisches Museum Bern",
       "ok": true,
-      "nb": 20
+      "nb": 18
     },
     {
       "nom": "MüZe Muri-Gümligen",
@@ -69,7 +69,7 @@
     {
       "nom": "Eventfrog",
       "ok": true,
-      "nb": 29
+      "nb": 25
     }
   ],
   "offres_regulieres": [
@@ -176,7 +176,7 @@
     {
       "id": "regulier-punktli-spielzimmer",
       "titre": "Pünktli – Spielzimmer",
-      "debut": "2026-11-29T00:00",
+      "debut": "2026-11-30T00:00",
       "lieu_nom": "MüZe Muri-Gümligen (Thoracherhus)",
       "source": "MüZe Muri-Gümligen",
       "url_source": "https://www.mueze-muri-guemligen.ch/treffpunkt/puenktli/",
@@ -200,190 +200,6 @@
     }
   ],
   "evenements": [
-    {
-      "id": "creaviva-14498-202611291000",
-      "titre": "Karneval der Käfer: Kreativ verweilen Fünfliber-Werkstatt",
-      "debut": "2026-11-29T10:00",
-      "lieu_nom": "Creaviva, Zentrum Paul Klee",
-      "source": "Creaviva (Zentrum Paul Klee)",
-      "url_source": "https://zpk.org/de/kreativ-verweilen/karneval-der-kaefer",
-      "description_courte": "Gepunktet, gestreift oder mit ganz vielen Beinchen? Mit verschiedenen Stempeln lassen wir im November kleine Käfer entstehen, die sich Schicht für Schicht zu einer fröhlichen Krabbelgesellschaft… Täglich zwischen 10:00–17:00 · Loft im Creaviva",
-      "fin": "2026-11-29T17:00",
-      "adresse": "Monument im Fruchtland 3, 3006 Bern",
-      "latitude": null,
-      "longitude": null,
-      "age_min": 4,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "Ab 4 J. bis ins hohe Alter",
-      "prix": "inconnu",
-      "inscription_requise": null,
-      "categorie": "atelier",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
-    {
-      "id": "mqb-tiergeschichten-aus-dem-naturlabor-202611291330",
-      "titre": "Tiergeschichten aus dem Naturlabor",
-      "debut": "2026-11-29T13:30",
-      "lieu_nom": "The Natural History Museum of Bern",
-      "source": "MuseumsQuartier Bern",
-      "url_source": "https://www.mqb.ch/en/agenda/tiergeschichten-aus-dem-naturlabor",
-      "description_courte": "Was für ein Theater in unserem Naturlabor! Das Forschungsteam Nin und Phora (Carlo Segginger und Kathrin Fischer) wird durch einen magischen Duft in eine Mikrowelt katapultiert. Dort erleben die…",
-      "fin": "2026-11-29T14:10",
-      "adresse": "Bernastrasse 15, 3005 Bern",
-      "latitude": 46.94214119999999,
-      "longitude": 7.4489427,
-      "age_min": 4,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "",
-      "prix": "entrée + 5 CHF",
-      "inscription_requise": false,
-      "categorie": "conte",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": [
-        {
-          "source": "Naturhistorisches Museum Bern",
-          "url_source": "https://www.nmbe.ch/de/kalender/tiergeschichten-aus-dem-naturlabor-nins-und-phoras-reisen-die-erdzeitalter"
-        },
-        {
-          "source": "Eventfrog",
-          "url_source": "https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/tiergeschichten-aus-dem-naturlabor-bern-7490359821209713030.html"
-        }
-      ]
-    },
-    {
-      "id": "creaviva-14208-202611291400",
-      "titre": "Vogelperspektive: Workshop Offenes Atelier",
-      "debut": "2026-11-29T14:00",
-      "lieu_nom": "Creaviva, Zentrum Paul Klee",
-      "source": "Creaviva (Zentrum Paul Klee)",
-      "url_source": "https://zpk.org/de/workshop/vogelperspektive",
-      "description_courte": "Wir schneiden biomorphe Formen aus Seidenpapier aus und schichten Lage für Lage übereinander. Ein Park entsteht mit eigenen Wegen, Bäumen, Teichen und allem, was darin Platz findet. Atelier 1",
-      "fin": "2026-11-29T15:00",
-      "adresse": "Monument im Fruchtland 3, 3006 Bern",
-      "latitude": null,
-      "longitude": null,
-      "age_min": 4,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "Ab 4 J. bis ins hohe Alter",
-      "prix": "18 CHF",
-      "inscription_requise": null,
-      "categorie": "atelier",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
-    {
-      "id": "eventfrog-7523690572986483479",
-      "titre": "Pica & Poco",
-      "debut": "2026-11-29T14:00",
-      "lieu_nom": "Theater Matte",
-      "source": "Eventfrog",
-      "url_source": "https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/pica-poco-bern-7523690572986483479.html",
-      "description_courte": "Ein heiteres und liebevolles Theatererlebnis für alle Menschen ab 3 Jahren. Mit Humor, Poesie und jeder Menge Entdeckungslust für die ganze Familie. Von und mit Livia Franz und Markus Maria Enggist.",
-      "fin": null,
-      "adresse": "Mattenenge 1, 3011 Bern",
-      "latitude": 46.9491997,
-      "longitude": 7.4580302,
-      "age_min": 3,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "",
-      "prix": "inconnu",
-      "inscription_requise": null,
-      "categorie": "spectacle",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
-    {
-      "id": "creaviva-14208-202611291600",
-      "titre": "Vogelperspektive: Workshop Offenes Atelier",
-      "debut": "2026-11-29T16:00",
-      "lieu_nom": "Creaviva, Zentrum Paul Klee",
-      "source": "Creaviva (Zentrum Paul Klee)",
-      "url_source": "https://zpk.org/de/workshop/vogelperspektive",
-      "description_courte": "Wir schneiden biomorphe Formen aus Seidenpapier aus und schichten Lage für Lage übereinander. Ein Park entsteht mit eigenen Wegen, Bäumen, Teichen und allem, was darin Platz findet. Atelier 1",
-      "fin": "2026-11-29T17:00",
-      "adresse": "Monument im Fruchtland 3, 3006 Bern",
-      "latitude": null,
-      "longitude": null,
-      "age_min": 4,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "Ab 4 J. bis ins hohe Alter",
-      "prix": "18 CHF",
-      "inscription_requise": null,
-      "categorie": "atelier",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
-    {
-      "id": "eventfrog-7521102083136689905",
-      "titre": "Samichlous-Auszug aus dem Zytglogge",
-      "debut": "2026-11-29T16:45",
-      "lieu_nom": "Kramgasse",
-      "source": "Eventfrog",
-      "url_source": "https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltungen/samichlous-auszug-aus-dem-zytglogge-bern-7521102083136689905.html",
-      "description_courte": "Jährlich begrüsst der Oberchlaus die Besucher mit einer Geschichte. Mit dem fünften Glockenschlag ziehen ca. 15 Samichlous- und Schmutzli-Paare aus dem Zytglogge aus und mischen sich unter das Volk.",
-      "fin": "2026-11-29T17:30",
-      "adresse": "Kramgasse, 3011 Bern",
-      "latitude": 46.9479793,
-      "longitude": 7.4506807,
-      "age_min": null,
-      "age_max": null,
-      "age_source": null,
-      "age_texte": "",
-      "prix": "inconnu",
-      "inscription_requise": null,
-      "categorie": "fête",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
-    {
-      "id": "eventfrog-7505589300311905460",
-      "titre": "ISBerne kennenlernen – Open Morning für Familien",
-      "debut": "2026-11-30T09:30",
-      "lieu_nom": "International School of Berne",
-      "source": "Eventfrog",
-      "url_source": "https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltungen/isberne-kennenlernen-open-morning-fuer-familien-guemligen-7505589300311905460.html",
-      "description_courte": "Bei unserem Open Morning entdecken Familien unsere Bildungsangebote für Kinder und Jugendliche von 3 bis 18 Jahren und erleben den Schulalltag auf unserem Campus in Gümligen.",
-      "fin": "2026-11-30T11:00",
-      "adresse": "Allmendingenweg 9, 3073 Gümligen ",
-      "latitude": 46.93017259999999,
-      "longitude": 7.516626200000019,
-      "age_min": 3,
-      "age_max": 18,
-      "age_source": "fourni",
-      "age_texte": "",
-      "prix": "inconnu",
-      "inscription_requise": null,
-      "categorie": null,
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
     {
       "id": "mueze-pokemon-tauschboerse-02-12-2026-1400",
       "titre": "Pokémon Tauschbörse",
@@ -1050,7 +866,7 @@
       "age_max": null,
       "age_source": "fourni",
       "age_texte": "8+",
-      "prix": "inconnu",
+      "prix": "10–37 CHF",
       "inscription_requise": null,
       "categorie": "spectacle",
       "type": "événement",
