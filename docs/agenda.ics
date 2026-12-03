@@ -54,123 +54,10 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Märlistunde
-DTSTART;TZID=Europe/Zurich:20261202T140000
-DTEND;TZID=Europe/Zurich:20261202T144500
-DTSTAMP:20261201T222154Z
-UID:kob-21355-202612021400@agenda-familles-berne
-DESCRIPTION:Mit Barbara Häusermann und Nadine Toller-Schwab.\nSource : Ko
- rnhausbibliotheken\nhttps://www.kob.ch/veranstaltung/maerlistunde/
-LOCATION:Bibliothek Muri-Gümligen
-URL:https://www.kob.ch/veranstaltung/maerlistunde/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pokémon Tauschbörse
-DTSTART;TZID=Europe/Zurich:20261202T140000
-DTEND;TZID=Europe/Zurich:20261202T160000
-DTSTAMP:20261201T222154Z
-UID:mueze-pokemon-tauschboerse-02-12-2026-1400@agenda-familles-berne
-DESCRIPTION:Komm und schnapp sie dir!\nSource : MüZe Muri-Gümligen\nhttp
- s://www.mueze-muri-guemligen.ch/veranstaltungen/pokemon-tauschboerse-02-12
- -2026/
-LOCATION:MüZe Muri-Gümligen (Thoracherhus)\, Kranichweg 10\, 3074 Muri b
- ei Bern
-URL:https://www.mueze-muri-guemligen.ch/veranstaltungen/pokemon-tauschboer
- se-02-12-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Märlihuus
-DTSTART;TZID=Europe/Zurich:20261202T140000
-DTEND;TZID=Europe/Zurich:20261202T153000
-DTSTAMP:20261201T222154Z
-UID:eventfrog-7515794771371130829@agenda-familles-berne
-DESCRIPTION:Schauspielerin Prisca Saxer erzählt Geschichten für Kleine\,
-  Halb-Starke und Möchte-Gern-Grosse und zaubert ihnen warme Ohren und gro
- sse Augen.\nSource : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstalt
- ungen/familienveranstaltungen/maerlihuus-bern-7515794771371130829.html
-LOCATION:Berner Generationenhaus\, Bahnhofplatz 2\, 3011 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltunge
- n/maerlihuus-bern-7515794771371130829.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gschichte-Zyt u Baschtle
-DTSTART;TZID=Europe/Zurich:20261202T141500
-DTEND;TZID=Europe/Zurich:20261202T163000
-DTSTAMP:20261201T222154Z
-UID:kob-23589-202612021415@agenda-familles-berne
-DESCRIPTION:14.15 Uhr Geschichte in der Bibliothek 14.30 bis 16.30 Uhr Bas
- teln im Kirchgemeindehaus Für Kinder ab vier Jahren in Begleitung einer e
- rwachsenen Person. Mitnehmen: Kartonkiste oder Sack für…\nSource : Korn
- hausbibliotheken\nhttps://www.kob.ch/veranstaltung/gschichte-zyt-u-baschtl
- e/
-LOCATION:Bibliothek Münsingen
-URL:https://www.kob.ch/veranstaltung/gschichte-zyt-u-baschtle/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Märchen und Zeichnen
-DTSTART;TZID=Europe/Zurich:20261202T143000
-DTEND;TZID=Europe/Zurich:20261202T153000
-DTSTAMP:20261201T222154Z
-UID:mueze-maerchen-und-zeichnen-02-12-2026-1430@agenda-familles-berne
-DESCRIPTION:Tauche ein in die Welt der Geschichten! Zuerst lauschen wir sp
- annenden Märli und dann geht die Reise weiter und du darfst mit Farbstift
- en zeichnen\, was du mit den Geschichten erlebt hast oder was…\nSource :
-  MüZe Muri-Gümligen\nhttps://www.mueze-muri-guemligen.ch/veranstaltungen
- /maerchen-und-zeichnen-02-12-2026/
-LOCATION:MüZe Muri-Gümligen (Thoracherhus)\, Kranichweg 10\, 3074 Muri b
- ei Bern
-URL:https://www.mueze-muri-guemligen.ch/veranstaltungen/maerchen-und-zeich
- nen-02-12-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Atelier bilingue / zweisprachiger Workshop: Reise in die Freiheit:
-  Workshop s'aMUSÉE !
-DTSTART;TZID=Europe/Zurich:20261202T143000
-DTEND;TZID=Europe/Zurich:20261202T160000
-DTSTAMP:20261201T222154Z
-UID:kmb-14202-202612021430@agenda-familles-berne
-DESCRIPTION:Rejoins-nous dans le monde passionnant de l’art et découvre
-  les artistes et les histoires derrière leurs œuvres.\nSource : Kunstmus
- eum Bern\nhttps://www.kunstmuseumbern.ch/de/workshop/atelier-bilingue-zwei
- sprachiger-workshop-reise-die-freiheit
-LOCATION:Kunstmuseum Bern\, Hodlerstrasse 8–12\, 3011 Bern
-URL:https://www.kunstmuseumbern.ch/de/workshop/atelier-bilingue-zweisprach
- iger-workshop-reise-die-freiheit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Märli auf dem Münsterturm
-DTSTART;TZID=Europe/Zurich:20261202T143000
-DTEND;TZID=Europe/Zurich:20261202T160000
-DTSTAMP:20261201T222154Z
-UID:eventfrog-7432775166084572745@agenda-familles-berne
-DESCRIPTION:Märli auf dem Münsterturm - Kindergeschichten mit Brigitte H
- irsig\nSource : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen
- /familienveranstaltungen/maerli-auf-dem-muensterturm-bern-7432775166084572
- 745.html
-LOCATION:Berner Münsterturm\, Münsterplatz 1\, 3000 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltunge
- n/maerli-auf-dem-muensterturm-bern-7432775166084572745.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Grenouille: «Schlafen Fische?»
-DTSTART;TZID=Europe/Zurich:20261202T160000
-DTEND;TZID=Europe/Zurich:20261202T170000
-DTSTAMP:20261201T222154Z
-UID:eventfrog-7523784444437639516@agenda-familles-berne
-DESCRIPTION:Sannas kleiner Bruder Emil ist gestorben. Ist der Tod wirklich
-  Schlafes Bruder? Ein Theatersolo über die grossen\, kleinen\, letzten Fr
- agen des Lebens – feinfühlig\, mutig und mit leichtfüssigem Witz.\nSou
- rce : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/kinderthe
- ater/la-grenouille-schlafen-fische-bern-7523784444437639516.html
-LOCATION:Tojo Theater\, Neubrückstrasse 8\, 3001 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/la-greno
- uille-schlafen-fische-bern-7523784444437639516.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Värsli-Zyt
 DTSTART;TZID=Europe/Zurich:20261203T093000
 DTEND;TZID=Europe/Zurich:20261203T100000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-50819-202612030930@agenda-familles-berne
 DESCRIPTION:Geschichten\, Verse\, Lieder mit Carmen Lüthi für Kinder bis
   vier Jahre in Begleitung. Kostenlos. Anmeldung: muensingen@kob.ch Im Ansc
@@ -183,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:Samichlaus
 DTSTART;TZID=Europe/Zurich:20261204T093000
 DTEND;TZID=Europe/Zurich:20261204T103000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:mueze-samichlaus-04-12-2026-0930@agenda-familles-berne
 DESCRIPTION:Der Samichlaus besucht uns in der TreffPunkt MüZe Cafeteria! 
  Gemeinsam verbringen wir einen schönen Morgen bei Gritibänzduft während
@@ -199,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Festliche Fotos im TreffPunkt MüZe
 DTSTART;TZID=Europe/Zurich:20261204T093000
 DTEND;TZID=Europe/Zurich:20261204T113000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:mueze-festliche-fotos-im-treffpunkt-mueze-04-12-2026-0930@agenda-famil
  les-berne
 DESCRIPTION:Lasst eure Kinder professionell von Frauke Supersaxo fotografi
@@ -215,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:Festliche Fotos im TreffPunkt MüZe
 DTSTART;TZID=Europe/Zurich:20261204T150000
 DTEND;TZID=Europe/Zurich:20261204T170000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:mueze-festliche-fotos-im-treffpunkt-mueze-04-12-2026-2-1500@agenda-fam
  illes-berne
 DESCRIPTION:Lasst eure Kinder professionell von Frauke Supersaxo fotografi
@@ -231,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:NPZ Chlousetag
 DTSTART;TZID=Europe/Zurich:20261204T160000
 DTEND;TZID=Europe/Zurich:20261204T213000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7526961894101405020@agenda-familles-berne
 DESCRIPTION:Ein Fest für die ganze (NPZ) Familie\nSource : Eventfrog\nhtt
  ps://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltungen/npz-c
@@ -244,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:Gemeinsames Singen in der Aula
 DTSTART;TZID=Europe/Zurich:20261204T181500
 DTEND;TZID=Europe/Zurich:20261204T191500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7498310638147491296@agenda-familles-berne
 DESCRIPTION:Gemeinsam singen wir Weihnachtslieder in der Aula. Begleitung 
  am Klavier durch Lucas Hauser.\nSource : Eventfrog\nhttps://eventfrog.ch/d
@@ -258,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Märchentheater im Psychomotorik-Raum
 DTSTART;TZID=Europe/Zurich:20261204T181500
 DTEND;TZID=Europe/Zurich:20261204T191500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7498313272128489790@agenda-familles-berne
 DESCRIPTION:Tauche ein in die Märchenwelt. Gespielt und musiziert von ver
  schiedenen Lehrpersonen.\nSource : Eventfrog\nhttps://eventfrog.ch/de/p/ki
@@ -272,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:Gemeinsames Singen in der Aula
 DTSTART;TZID=Europe/Zurich:20261204T181500
 DTEND;TZID=Europe/Zurich:20261204T191500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7498299149315492114@agenda-familles-berne
 DESCRIPTION:Gemeinsam singen wir Weihnachtslieder in der Aula. Begleitung 
  am Klavier durch Lucas Hauser.\nSource : Eventfrog\nhttps://eventfrog.ch/d
@@ -286,7 +173,7 @@ BEGIN:VEVENT
 SUMMARY:La Grenouille: «Schlafen Fische?»
 DTSTART;TZID=Europe/Zurich:20261204T190000
 DTEND;TZID=Europe/Zurich:20261204T200000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7523784536557152023@agenda-familles-berne
 DESCRIPTION:Sannas kleiner Bruder Emil ist gestorben. Ist der Tod wirklich
   Schlafes Bruder? Ein Theatersolo über die grossen\, kleinen\, letzten Fr
@@ -301,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Sternenwochen
 DTSTART;TZID=Europe/Zurich:20261205T100000
 DTEND;TZID=Europe/Zurich:20261205T130000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-51449-202612051000@agenda-familles-berne
 DESCRIPTION:Sammelaktion von Kindern für Kinder Kinder vom Quartier backe
  n und verkaufen Kuchen und sammeln für Flüchtlingskinder aus Laos\, die 
@@ -315,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:3 x S – Spiel\, Spass\, Sprachen
 DTSTART;TZID=Europe/Zurich:20261205T100000
 DTEND;TZID=Europe/Zurich:20261205T110000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-37699-202612051000@agenda-familles-berne
 DESCRIPTION:Was wir machen: Spielerisch Französisch und Englisch sprechen
   mit dem Wortschatz\, den wir haben. Wir spielen Karten\, erfinden Geschic
@@ -329,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:Schenk mir eine Geschichte auf Persisch (Farsi)
 DTSTART;TZID=Europe/Zurich:20261205T110000
 DTEND;TZID=Europe/Zurich:20261205T120000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-50148-202612051100@agenda-familles-berne
 DESCRIPTION:Wer die Muttersprache gut spricht\, lernt andere Sprachen bess
  er! Kinder von zwei bis sechs Jahren\, ihre älteren Geschwister sowie ihr
@@ -344,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261205T110000
 DTEND;TZID=Europe/Zurich:20261205T120000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7523690386281221444@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -359,7 +246,7 @@ BEGIN:VEVENT
 SUMMARY:Schenk mir eine Geschichte auf Albanisch
 DTSTART;TZID=Europe/Zurich:20261205T130000
 DTEND;TZID=Europe/Zurich:20261205T140000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-41275-202612051300@agenda-familles-berne
 DESCRIPTION:Më trego një përrallë në gjuhën shqipe\nSource : Kornhau
  sbibliotheken\nhttps://www.kob.ch/veranstaltung/schenk-mir-eine-geschichte
@@ -373,7 +260,7 @@ SUMMARY:Musikalische Geschichte und Instrumentenparcours mit dem Junior En
  semble der Jugendmusik Bern-Bümpliz
 DTSTART;TZID=Europe/Zurich:20261205T140000
 DTEND;TZID=Europe/Zurich:20261205T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-50970-202612051400@agenda-familles-berne
 DESCRIPTION:Geschichte hören. Musik entdecken. Instrumente ausprobieren. 
  Was passiert\, wenn eine Geschichte plötzlich zu klingen beginnt? Das Jun
@@ -389,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:Schenk mir eine Geschichte auf Russisch
 DTSTART;TZID=Europe/Zurich:20261205T140000
 DTEND;TZID=Europe/Zurich:20261205T150000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-33939-202612051400@agenda-familles-berne
 DESCRIPTION:Подарите мне рассказ по-русски.\nSou
  rce : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/schenk-mir-ei
@@ -402,7 +289,7 @@ BEGIN:VEVENT
 SUMMARY:Gewürznelken und Tannenduft
 DTSTART;TZID=Europe/Zurich:20261205T140000
 DTEND;TZID=Europe/Zurich:20261205T180000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:boga-gewuerznelken_und_tannenduft_0512-202612051400@agenda-familles-be
  rne
 DESCRIPTION:Weihnachten lockt schon bald mit besinnlichem Duft und Kerzens
@@ -418,7 +305,7 @@ BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261205T140000
 DTEND;TZID=Europe/Zurich:20261205T150000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7523690912569934827@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -433,7 +320,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261205T150000
 DTEND;TZID=Europe/Zurich:20261205T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:buehnenbern-schneekonigin-202612051500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -446,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:Wiehnachte für d'Alina
 DTSTART;TZID=Europe/Zurich:20261205T150000
 DTEND;TZID=Europe/Zurich:20261205T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:puppentheater-act79-202612051500@agenda-familles-berne
 DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
  tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
@@ -460,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:Dr Samichlous chunnt i Tierpark Bern
 DTSTART;TZID=Europe/Zurich:20261205T153000
 DTEND;TZID=Europe/Zurich:20261205T163000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:tierpark-samichlous-chunnt-i-tierpark-202612051530@agenda-familles-ber
  ne
 DESCRIPTION:Samichlous\, Schmutzli und Esel bringen kleine Überraschungen
@@ -475,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:BON APP! (Teatro Lata)
 DTSTART;TZID=Europe/Zurich:20261205T160000
 DTEND;TZID=Europe/Zurich:20261205T170000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:schlachthaus-7421-202612051600@agenda-familles-berne
 DESCRIPTION:Frank und Carlos arbeiten beim Lieferservice Super Blitz – e
  in ganz schön stressiger Job! Im Minutentakt kommen neue Bestellungen rei
@@ -490,7 +377,7 @@ BEGIN:VEVENT
 SUMMARY:Wiehnachte für d'Alina
 DTSTART;TZID=Europe/Zurich:20261206T110000
 DTEND;TZID=Europe/Zurich:20261206T120000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:puppentheater-act79-202612061100@agenda-familles-berne
 DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
  tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
@@ -504,7 +391,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T120000
 DTEND;TZID=Europe/Zurich:20261206T132000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521874496065651453@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -517,7 +404,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T123000
 DTEND;TZID=Europe/Zurich:20261206T135000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521874748957049730@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -530,7 +417,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T133000
 DTEND;TZID=Europe/Zurich:20261206T145000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521875123218955414@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -543,7 +430,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T140000
 DTEND;TZID=Europe/Zurich:20261206T152000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521875338567129123@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -556,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:BON APP! (Teatro Lata)
 DTSTART;TZID=Europe/Zurich:20261206T150000
 DTEND;TZID=Europe/Zurich:20261206T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:schlachthaus-7422-202612061500@agenda-familles-berne
 DESCRIPTION:Frank und Carlos arbeiten beim Lieferservice Super Blitz – e
  in ganz schön stressiger Job! Im Minutentakt kommen neue Bestellungen rei
@@ -571,7 +458,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T150000
 DTEND;TZID=Europe/Zurich:20261206T162000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521875607405205984@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -584,7 +471,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T153000
 DTEND;TZID=Europe/Zurich:20261206T165000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521875728519939510@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -597,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:Munterbunt (Theater für die Allerjüngsten)
 DTSTART;TZID=Europe/Zurich:20261206T160000
 DTEND;TZID=Europe/Zurich:20261206T170000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:schlachthaus-7598-202612061600@agenda-familles-berne
 DESCRIPTION:Hier gibt es kein Gestern und kein Morgen. Minuten und Stunden
   können sich lang oder kurz anfühlen. Unser Körper und unsere Gefühle 
@@ -612,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T163000
 DTEND;TZID=Europe/Zurich:20261206T175000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521875872430722854@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -625,7 +512,7 @@ BEGIN:VEVENT
 SUMMARY:Chlousefahrten
 DTSTART;TZID=Europe/Zurich:20261206T170000
 DTEND;TZID=Europe/Zurich:20261206T182000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7521876026588183420@agenda-familles-berne
 DESCRIPTION:Mit dem historischen Tram zum Samichlous und zurück\nSource :
   Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienverans
@@ -638,7 +525,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261206T180000
 DTEND;TZID=Europe/Zurich:20261206T190000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:buehnenbern-schneekonigin-202612061800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -651,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:Värsli-Zyt
 DTSTART;TZID=Europe/Zurich:20261209T100000
 DTEND;TZID=Europe/Zurich:20261209T104500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-50710-202612091000@agenda-familles-berne
 DESCRIPTION:Mit Fabienne Liechti. Värsli und Sprachspiele für Kinder bis
   ca. vier Jahre in Begleitung einer Bezugsperson. Keine Anmeldung erforder
@@ -664,7 +551,7 @@ BEGIN:VEVENT
 SUMMARY:Kinder basteln für die Tierpark-Tiere
 DTSTART;TZID=Europe/Zurich:20261209T140000
 DTEND;TZID=Europe/Zurich:20261209T163000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:tierpark-kinder-basteln-fuer-die-daehlhoelzli-tiere-2-202612091400@age
  nda-familles-berne
 DESCRIPTION:Kinder basteln unter fachkundiger Anleitung Beschäftigungsobj
@@ -680,7 +567,7 @@ BEGIN:VEVENT
 SUMMARY:KREALINO – Kinderbasteln
 DTSTART;TZID=Europe/Zurich:20261209T140000
 DTEND;TZID=Europe/Zurich:20261209T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:mueze-krealino-kinderbasteln-09-12-2026-1400@agenda-familles-berne
 DESCRIPTION:Basteln für die Kleinen von 2-6 Jahren. 5 Franken pro Kind\, 
  inklusive einem kleinen Zvieri.\nSource : MüZe Muri-Gümligen\nhttps://ww
@@ -695,7 +582,7 @@ BEGIN:VEVENT
 SUMMARY:Eine Geschichte für dich!
 DTSTART;TZID=Europe/Zurich:20261209T143000
 DTEND;TZID=Europe/Zurich:20261209T150000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-51086-202612091430@agenda-familles-berne
 DESCRIPTION:Eine Geschichte für dich – auf Türkisch\, Arabisch\, Kurdi
  sch\, Persisch und Deutsch. Für Kinder ab dreijährig. Programm: 14.10.20
@@ -709,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:Geschichten vor Kunst: Workshop KunstSpatz
 DTSTART;TZID=Europe/Zurich:20261209T143000
 DTEND;TZID=Europe/Zurich:20261209T154500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kmb-1305-202612091430@agenda-familles-berne
 DESCRIPTION:Freuen Sie sich auf lebhaft erzählte Geschichten vor Kunstwer
  ken\, gefolgt vom gemeinsamen Gestalten im Atelier. Der KunstSpatz platzie
@@ -722,7 +609,7 @@ BEGIN:VEVENT
 SUMMARY:Wiehnachte für d'Alina
 DTSTART;TZID=Europe/Zurich:20261209T150000
 DTEND;TZID=Europe/Zurich:20261209T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:puppentheater-act79-202612091500@agenda-familles-berne
 DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
  tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
@@ -736,7 +623,7 @@ BEGIN:VEVENT
 SUMMARY:Pantomime GLÜZUWEI: Glücklich zu Weihnachten
 DTSTART;TZID=Europe/Zurich:20261209T153000
 DTEND;TZID=Europe/Zurich:20261209T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-50981-202612091530@agenda-familles-berne
 DESCRIPTION:Eine humorvolle Weihnachtsgeschichte – ganz ohne Worte Die P
  antomime handelt von den humorvollen Vorbereitungen für eine Weihnachtsfe
@@ -751,7 +638,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261209T180000
 DTEND;TZID=Europe/Zurich:20261209T190000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:buehnenbern-schneekonigin-202612091800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -764,7 +651,7 @@ BEGIN:VEVENT
 SUMMARY:Bilderbuchlesung Rosi: Weihnachtseinsatz auf dem Bauernhof
 DTSTART;TZID=Europe/Zurich:20261209T183000
 DTEND;TZID=Europe/Zurich:20261209T200000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-50989-202612091830@agenda-familles-berne
 DESCRIPTION:Bilderbuchgeschichte mit Evelyn Studer-Kopp Ein weihnachtliche
  r Feuerwehreinsatz auf dem Bauernhof: Rosi ist voller Vorfreude\, Weihnach
@@ -779,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:5.- Bastelstunde: Weihnachtsbaum (3006 Bern)
 DTSTART;TZID=Europe/Zurich:20261210T153000
 DTEND;TZID=Europe/Zurich:20261210T163000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7506328247799391526@agenda-familles-berne
 DESCRIPTION:Basteln und Geschichten hören: Kinder gestalten kreative Werk
  e aus verschiedensten Materialien\, begleitet von Stephanie. Empfohlen ab 
@@ -794,7 +681,7 @@ BEGIN:VEVENT
 SUMMARY:Kids Day- Ein Coiffeurerlebnis für Kinder
 DTSTART;TZID=Europe/Zurich:20261211T100000
 DTEND;TZID=Europe/Zurich:20261211T170000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7532490873164053235@agenda-familles-berne
 DESCRIPTION:Kinder von 2 bis 8 Jahren erhalten Haarschnitt und geniessen l
  ustige Aktivitäten sowie eine Snackbar bei diesem Anlass.\nSource : Event
@@ -809,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:Schachkurse für Kinder ab Schulalter
 DTSTART;TZID=Europe/Zurich:20261211T140000
 DTEND;TZID=Europe/Zurich:20261211T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-31727-202612111400@agenda-familles-berne
 DESCRIPTION:Für Schachinteressierte bieten wir in der Quartierbibliothek 
  Länggasse in Kooperation mit dem Schachklub Bern Schachkurse für Kinder 
@@ -822,7 +709,7 @@ BEGIN:VEVENT
 SUMMARY:Cocoriki – Lilemoi 1
 DTSTART;TZID=Europe/Zurich:20261211T144500
 DTEND;TZID=Europe/Zurich:20261211T153000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-36531-202612111445@agenda-familles-berne
 DESCRIPTION:dès 4 ans\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/
  veranstaltung/cocoriki-lilemoi/
@@ -833,7 +720,7 @@ BEGIN:VEVENT
 SUMMARY:Erzähl mir eine Geschichte auf Chinesisch
 DTSTART;TZID=Europe/Zurich:20261211T160000
 DTEND;TZID=Europe/Zurich:20261211T170000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-49469-202612111600@agenda-familles-berne
 DESCRIPTION:Wer die Muttersprache gut spricht\, lernt andere Sprachen bess
  er! Kinder von zwei bis sechs Jahren\, ihre älteren Geschwister sowie ihr
@@ -848,7 +735,7 @@ BEGIN:VEVENT
 SUMMARY:Cocoriki – Lilemoi 2
 DTSTART;TZID=Europe/Zurich:20261211T160000
 DTEND;TZID=Europe/Zurich:20261211T164500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-46404-202612111600@agenda-familles-berne
 DESCRIPTION:dès 4 ans\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/
  veranstaltung/cocoriki-lilemoi-2/
@@ -859,7 +746,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtliche Übernachtung im Dschungel für Kinder
 DTSTART;TZID=Europe/Zurich:20261211T180000
 DTEND;TZID=Europe/Zurich:20261211T190000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:tierpark-weihnachtliche-uebernachtung-im-dschungel-fuer-kinder-2026121
  11800@agenda-familles-berne
 DESCRIPTION:Ausverkauft. Übernachtung im Tierpark für Mädchen und Buben
@@ -875,7 +762,7 @@ BEGIN:VEVENT
 SUMMARY:Gschichte-Chischte mit Regina Messer
 DTSTART;TZID=Europe/Zurich:20261212T093000
 DTEND;TZID=Europe/Zurich:20261212T100000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-39228-202612120930@agenda-familles-berne
 DESCRIPTION:Für Kinder ab drei Jahren. Eltern/Begleitpersonen sind ebenfa
  lls willkommen. Ohne Anmeldung. Das Angebot ist kostenlos.\nSource : Kornh
@@ -888,7 +775,7 @@ BEGIN:VEVENT
 SUMMARY:Kunst-Tour für Kinder: Workshop Artur
 DTSTART;TZID=Europe/Zurich:20261212T101500
 DTEND;TZID=Europe/Zurich:20261212T121500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kmb-1255-202612121015@agenda-familles-berne
 DESCRIPTION:Erkunde gemeinsam mit anderen Kindern und Jugendlichen Kunst i
  m Museum sowie im öffentlichen Raum und gestalte selbst kreativ mit. Im A
@@ -901,7 +788,7 @@ BEGIN:VEVENT
 SUMMARY:Kinderlesung und -konzert mit ROSA MOND
 DTSTART;TZID=Europe/Zurich:20261212T103000
 DTEND;TZID=Europe/Zurich:20261212T113000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-51456-202612121030@agenda-familles-berne
 DESCRIPTION:ROSA MOND wartet auf den ersten Schnee\, probiert unheimlich g
  erne Güetziteig und liebt Glitzer über alles. Sie winkt jeden Abend der 
@@ -916,7 +803,7 @@ BEGIN:VEVENT
 SUMMARY:Zauberlaterne im Pathé Westside
 DTSTART;TZID=Europe/Zurich:20261212T104500
 DTEND;TZID=Europe/Zurich:20261212T123000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7529585159475041192@agenda-familles-berne
 DESCRIPTION:Die Zauberlaterne ist ein Filmklub für Kinder von 6 bis 12 Ja
  hren. Hier entdecken sie – ohne ihre Eltern\, aber in Begleitung verantw
@@ -931,7 +818,7 @@ BEGIN:VEVENT
 SUMMARY:Kinderführung mit allen Sinnen
 DTSTART;TZID=Europe/Zurich:20261212T110000
 DTEND;TZID=Europe/Zurich:20261212T120000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:buehnenbern-58261-202612121100@agenda-familles-berne
 DESCRIPTION:Bühnen Bern bietet verschiedene Führungen an\, die einen Bli
  ck hinter die Kulissen ermöglichen und die Arbeit unseres Vierspartenhaus
@@ -944,7 +831,7 @@ BEGIN:VEVENT
 SUMMARY:KIDS DISCO - CHRISTMAS EDITION @LE PORTIER\, BERN
 DTSTART;TZID=Europe/Zurich:20261212T140000
 DTEND;TZID=Europe/Zurich:20261212T180000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7523363827817124226@agenda-familles-berne
 DESCRIPTION:Kinder feiern zu Weihnachtsliedern mit Spielen\, Tattoos\, Gli
  tzer und Unterhaltung in einer festlichen Disco voller Zauber.\nSource : E
@@ -960,7 +847,7 @@ BEGIN:VEVENT
 SUMMARY:Märli-Zyt
 DTSTART;TZID=Europe/Zurich:20261212T141500
 DTEND;TZID=Europe/Zurich:20261212T144500
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-16370-202612121415@agenda-familles-berne
 DESCRIPTION:Märchen und Geschichten in der Bibliothek\, für Kinder ab vi
  er Jahren.\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltun
@@ -972,7 +859,7 @@ BEGIN:VEVENT
 SUMMARY:MUETIG SY – 3 Märchen\, 3 Lieder\, 3 Bilder
 DTSTART;TZID=Europe/Zurich:20261212T143000
 DTEND;TZID=Europe/Zurich:20261212T153000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7523394198218742608@agenda-familles-berne
 DESCRIPTION:Plattentaufe mit drei Märchen\, drei Liedern und drei Bildern
  : Erzählkunst mit musikalischer Begleitung.\nSource : Eventfrog\nhttps://
@@ -987,7 +874,7 @@ BEGIN:VEVENT
 SUMMARY:Wiehnachte für d'Alina
 DTSTART;TZID=Europe/Zurich:20261212T150000
 DTEND;TZID=Europe/Zurich:20261212T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:puppentheater-act79-202612121500@agenda-familles-berne
 DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
  tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
@@ -1001,7 +888,7 @@ BEGIN:VEVENT
 SUMMARY:Bestiarium (Annina Mosimann)
 DTSTART;TZID=Europe/Zurich:20261212T160000
 DTEND;TZID=Europe/Zurich:20261212T170000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:schlachthaus-7428-202612121600@agenda-familles-berne
 DESCRIPTION:Federn flattern\, Türen knarren\, Staub wird aufgewirbelt. In
   der Küche pfeift die Teekanne vor sich hin\, oben auf dem Dachboden wart
@@ -1017,7 +904,7 @@ BEGIN:VEVENT
 SUMMARY:Wiehnachte für d'Alina
 DTSTART;TZID=Europe/Zurich:20261213T110000
 DTEND;TZID=Europe/Zurich:20261213T120000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:puppentheater-act79-202612131100@agenda-familles-berne
 DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
  tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
@@ -1031,7 +918,7 @@ BEGIN:VEVENT
 SUMMARY:Новогодний праздник для детей
 DTSTART;TZID=Europe/Zurich:20261213T140000
 DTEND;TZID=Europe/Zurich:20261213T163000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7526028177635839952@agenda-familles-berne
 DESCRIPTION:Новогодний праздник с музыкой\, ве
  сельем и сказочными приключениями для д
@@ -1045,7 +932,7 @@ BEGIN:VEVENT
 SUMMARY:Wiehnachte für d'Alina
 DTSTART;TZID=Europe/Zurich:20261213T150000
 DTEND;TZID=Europe/Zurich:20261213T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:puppentheater-act79-202612131500@agenda-familles-berne
 DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
  tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
@@ -1059,7 +946,7 @@ BEGIN:VEVENT
 SUMMARY:Bestiarium (Annina Mosimann)
 DTSTART;TZID=Europe/Zurich:20261213T150000
 DTEND;TZID=Europe/Zurich:20261213T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:schlachthaus-7429-202612131500@agenda-familles-berne
 DESCRIPTION:Federn flattern\, Türen knarren\, Staub wird aufgewirbelt. In
   der Küche pfeift die Teekanne vor sich hin\, oben auf dem Dachboden wart
@@ -1075,7 +962,7 @@ BEGIN:VEVENT
 SUMMARY:Munterbunt (Theater für die Allerjüngsten)
 DTSTART;TZID=Europe/Zurich:20261213T150000
 DTEND;TZID=Europe/Zurich:20261213T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:schlachthaus-7590-202612131500@agenda-familles-berne
 DESCRIPTION:Wir werden ganz klein\, langsam kriechend\, wuselig krabbelnd
  \, dann ein Sprung – und dann wieder ganz leise\, bespielen wir die Welt
@@ -1090,7 +977,7 @@ BEGIN:VEVENT
 SUMMARY:ART MINI – Kleine Bühne VISAVIS
 DTSTART;TZID=Europe/Zurich:20261213T150000
 DTEND;TZID=Europe/Zurich:20261213T160000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:eventfrog-7523397618547852612@agenda-familles-berne
 DESCRIPTION:Karton wird zum Spielgefährten: Die Kleinsten und ihre Beglei
  tpersonen erkunden gemeinsam neue Formen\, Klänge und Möglichkeiten.\nSo
@@ -1106,7 +993,7 @@ BEGIN:VEVENT
 SUMMARY:Bilderbuchgeschichte mit Joachim Flach und Charly
 DTSTART;TZID=Europe/Zurich:20261215T150000
 DTEND;TZID=Europe/Zurich:20261215T153000
-DTSTAMP:20261201T222154Z
+DTSTAMP:20261203T033243Z
 UID:kob-25361-202612151500@agenda-familles-berne
 DESCRIPTION:Bilderbuchgeschichte mit Joachim Flach und Charly. Geeignet f
  ür Kinder ab drei Jahren in Begleitung einer erwachsenen Person.\nSource 
@@ -1115,5 +1002,253 @@ DESCRIPTION:Bilderbuchgeschichte mit Joachim Flach und Charly. Geeignet f
 LOCATION:Bibliothek Worb
 URL:https://www.kob.ch/veranstaltung/bilderbuchgeschichte-mit-joachim-flac
  h/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Värsli-Zyt
+DTSTART;TZID=Europe/Zurich:20261216T100000
+DTEND;TZID=Europe/Zurich:20261216T104500
+DTSTAMP:20261203T033243Z
+UID:kob-20165-202612161000@agenda-familles-berne
+DESCRIPTION:Mit Fabienne Liechti Värsli und Sprachspiele für Kinder von 
+ Null bis ca. vier Jahren in Begleitung einer Bezugsperson. Keine Anmeldung
+  erforderlich\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/veranstal
+ tung/vaersli-zyt/
+LOCATION:Bibliothek Ittigen
+URL:https://www.kob.ch/veranstaltung/vaersli-zyt/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spielplatz vor der Bibliothek
+DTSTART;TZID=Europe/Zurich:20261216T140000
+DTEND;TZID=Europe/Zurich:20261216T170000
+DTSTAMP:20261203T033243Z
+UID:kob-44157-202612161400@agenda-familles-berne
+DESCRIPTION:Die Bibliothek erweitert sich im Aussenbereich mit auf den Pla
+ tz gebrachten Erfahrungs-\, Werk- und Spielmöglichkeiten. Der dabei entst
+ ehenden Unternehmungs- und Abenteuerlust begegnet das Team des…\nSource 
+ : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/spielplatz-vor-de
+ r-bibliothek/
+LOCATION:Bibliothek Länggasse
+URL:https://www.kob.ch/veranstaltung/spielplatz-vor-der-bibliothek/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kinder basteln für die Tierpark-Tiere
+DTSTART;TZID=Europe/Zurich:20261216T140000
+DTEND;TZID=Europe/Zurich:20261216T163000
+DTSTAMP:20261203T033243Z
+UID:tierpark-kinder-basteln-fuer-die-daehlhoelzli-tiere-202612161400@agend
+ a-familles-berne
+DESCRIPTION:Kinder basteln unter fachkundiger Anleitung Beschäftigungsobj
+ ekte für die Tiere und dürfen dann beim «Auspacken» zuschauen. – An 
+ diesem Tag darfst du mithelfen\, etwas für Affen\, Fische oder…\nSource
+  : Tierpark Bern\nhttps://tierpark-bern.ch/event/kinder-basteln-fuer-die-d
+ aehlhoelzli-tiere/
+LOCATION:Tierpark Dählhölzli\, Tierparkweg 1\, 3005 Bern
+URL:https://tierpark-bern.ch/event/kinder-basteln-fuer-die-daehlhoelzli-ti
+ ere/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tierzeichnen
+DTSTART;TZID=Europe/Zurich:20261216T140000
+DTEND;TZID=Europe/Zurich:20261216T160000
+DTSTAMP:20261203T033243Z
+UID:nmbe-tierzeichnen-202612161400@agenda-familles-berne
+DESCRIPTION:Für alle\, die gerne zeichnen und es noch besser können woll
+ en. Zeichen- und Malwerkstatt für Gross und Klein\, für Neulinge und Ge
+ übte.\nSource : Naturhistorisches Museum Bern\nhttps://www.nmbe.ch/de/kal
+ ender/tierzeichnen
+LOCATION:Naturhistorisches Museum Bern\, Bernastrasse 15\, 3005 Bern
+URL:https://www.nmbe.ch/de/kalender/tierzeichnen
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Märli-Zyt
+DTSTART;TZID=Europe/Zurich:20261216T141500
+DTEND;TZID=Europe/Zurich:20261216T144500
+DTSTAMP:20261203T033243Z
+UID:kob-16370-202612161415@agenda-familles-berne
+DESCRIPTION:Märchen und Geschichten in der Bibliothek\, für Kinder ab vi
+ er Jahren.\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltun
+ g/maerli-zyt/
+LOCATION:Bibliothek Münsingen
+URL:https://www.kob.ch/veranstaltung/maerli-zyt/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Märli u angeri Gschichtli
+DTSTART;TZID=Europe/Zurich:20261216T141500
+DTEND;TZID=Europe/Zurich:20261216T150000
+DTSTAMP:20261203T033243Z
+UID:kob-23099-202612161415@agenda-familles-berne
+DESCRIPTION:Trudy Studer erzählt Märchen\, mit und ohne das geheimnisvol
+ le Kamishibai. Kamishibai ist eine traditionelle japanische Form des Gesch
+ ichtenerzählens. Das Wort setzt sich zusammen aus Kami = Papier…\nSourc
+ e : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/maerli-u-angeri
+ -gschichtli-3/
+LOCATION:Bibliothek Urtenen-Schönbühl
+URL:https://www.kob.ch/veranstaltung/maerli-u-angeri-gschichtli-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bibliotheks-Gschichtli
+DTSTART;TZID=Europe/Zurich:20261216T143000
+DTEND;TZID=Europe/Zurich:20261216T151000
+DTSTAMP:20261203T033243Z
+UID:kob-43496-202612161430@agenda-familles-berne
+DESCRIPTION:Unsere Erzählerin Tabea und ihre treue Begleiterin\, die Schi
+ ldkröte Mona\, nehmen euch mit in eine zauberhafte Geschichtenwelt voller
+  Verse\, Lieder und Basteleien. Für Kinder ab vier Jahren in…\nSource :
+  Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/bibliotheksgschich
+ tli/
+LOCATION:Bibliothek Bümpliz
+URL:https://www.kob.ch/veranstaltung/bibliotheksgschichtli/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gschichtli ir Bibliothek
+DTSTART;TZID=Europe/Zurich:20261216T143000
+DTEND;TZID=Europe/Zurich:20261216T150000
+DTSTAMP:20261203T033243Z
+UID:kob-40491-202612161430@agenda-familles-berne
+DESCRIPTION:Gschichtli ir Bibliothek verzellt vor Karin von Ballmoos für 
+ Chind ab 3-jährig.\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/ver
+ anstaltung/gschichtli-ir-bibliothek-2/
+LOCATION:Bibliothek Zollikofen
+URL:https://www.kob.ch/veranstaltung/gschichtli-ir-bibliothek-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Theaternachmittag für Kids
+DTSTART;TZID=Europe/Zurich:20261216T143000
+DTEND;TZID=Europe/Zurich:20261216T160000
+DTSTAMP:20261203T033243Z
+UID:mueze-theaternachmittag-fuer-kids-16-12-2026-1430@agenda-familles-bern
+ e
+DESCRIPTION:Wir spielen Theater!\nSource : MüZe Muri-Gümligen\nhttps://w
+ ww.mueze-muri-guemligen.ch/veranstaltungen/theaternachmittag-fuer-kids-16-
+ 12-2026/
+LOCATION:MüZe Muri-Gümligen (Thoracherhus)\, Kranichweg 10\, 3074 Muri b
+ ei Bern
+URL:https://www.mueze-muri-guemligen.ch/veranstaltungen/theaternachmittag-
+ fuer-kids-16-12-2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261216T150000
+DTEND;TZID=Europe/Zurich:20261216T160000
+DTSTAMP:20261203T033243Z
+UID:puppentheater-act79-202612161500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Märli mit Regina Wüthrich
+DTSTART;TZID=Europe/Zurich:20261216T150000
+DTEND;TZID=Europe/Zurich:20261216T153000
+DTSTAMP:20261203T033243Z
+UID:kob-19723-202612161500@agenda-familles-berne
+DESCRIPTION:Geeignet für Kinder ab vier Jahren in Begleitung einer erwach
+ senen Person.\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/veranstal
+ tung/maerli/
+LOCATION:Bibliothek Worb
+URL:https://www.kob.ch/veranstaltung/maerli/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Erzähl- und Bastelstunde mit einer Vogelgeschichte
+DTSTART;TZID=Europe/Zurich:20261216T150000
+DTEND;TZID=Europe/Zurich:20261216T160000
+DTSTAMP:20261203T033243Z
+UID:kob-44275-202612161500@agenda-familles-berne
+DESCRIPTION:Regula Nobs kommt im Jahr 2026 mit einem Koffer voller Ideen
+ … Wir freuen uns auf euch!\nSource : Kornhausbibliotheken\nhttps://www.k
+ ob.ch/veranstaltung/erzaehl-und-bastelstunde-2/
+LOCATION:Bibliothek Ittigen
+URL:https://www.kob.ch/veranstaltung/erzaehl-und-bastelstunde-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Schenk mir eine Geschichte auf Arabisch
+DTSTART;TZID=Europe/Zurich:20261216T150000
+DTEND;TZID=Europe/Zurich:20261216T160000
+DTSTAMP:20261203T033243Z
+UID:kob-38831-202612161500@agenda-familles-berne
+DESCRIPTION:Wer die Muttersprache gut spricht\, lernt andere Sprachen bess
+ er! Kinder von zwei bis sechs Jahren\, ihre älteren Geschwister sowie ihr
+ e Eltern oder Grosseltern sind herzlich eingeladen zum…\nSource : Kornha
+ usbibliotheken\nhttps://www.kob.ch/veranstaltung/schenk-mir-eine-geschicht
+ e-auf-arabisch/
+LOCATION:Bibliothek Tscharnergut
+URL:https://www.kob.ch/veranstaltung/schenk-mir-eine-geschichte-auf-arabis
+ ch/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gschichte us dr Truhe mit Übernachtungsparty für euer Kuscheltie
+ r
+DTSTART;TZID=Europe/Zurich:20261216T160000
+DTEND;TZID=Europe/Zurich:20261216T163000
+DTSTAMP:20261203T033243Z
+UID:kob-51416-202612161600@agenda-familles-berne
+DESCRIPTION:Pssst … was machen Stofftiere eigentlich nachts in der Bibli
+ othek? Bei der nächsten Geschichtenstunde lädt unser Maskottchen Omu die
+  Kuscheltiere zu einer Übernachtungsparty ein. Bringt euer…\nSource : K
+ ornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/gschichte-us-dr-truh
+ e-mit-uebernachtungsparty-fuer-euer-kuscheltier/
+LOCATION:Bibliothek Ostermundigen mit Ludothek
+URL:https://www.kob.ch/veranstaltung/gschichte-us-dr-truhe-mit-uebernachtu
+ ngsparty-fuer-euer-kuscheltier/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tierzeichnen abends
+DTSTART;TZID=Europe/Zurich:20261216T180000
+DTEND;TZID=Europe/Zurich:20261216T200000
+DTSTAMP:20261203T033243Z
+UID:nmbe-tierzeichnen-abends-202612161800@agenda-familles-berne
+DESCRIPTION:Für alle\, die gerne zeichnen und es noch besser können woll
+ en. Zeichen- und Malwerkstatt für Gross und Klein\, für Neulinge und Ge
+ übte.\nSource : Naturhistorisches Museum Bern\nhttps://www.nmbe.ch/de/kal
+ ender/tierzeichnen-abends
+LOCATION:Naturhistorisches Museum Bern\, Bernastrasse 15\, 3005 Bern
+URL:https://www.nmbe.ch/de/kalender/tierzeichnen-abends
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Geschichten – Lieder – Värsli – Spiele
+DTSTART;TZID=Europe/Zurich:20261217T093000
+DTEND;TZID=Europe/Zurich:20261217T100000
+DTSTAMP:20261203T033243Z
+UID:kob-51412-202612170930@agenda-familles-berne
+DESCRIPTION:Für alle Kinder bis vier Jahre und ihre Eltern. Wir freuen un
+ s auf euch! Gratis und ohne Anmeldung Im Anschluss Bücher ausleihen und/o
+ der im Mütterzentrum gemeinsam Znüni essen und spielen. Eine…\nSource 
+ : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/geschichten-liede
+ r-vaersli-spiele/
+LOCATION:Bibliothek Tscharnergut
+URL:https://www.kob.ch/veranstaltung/geschichten-lieder-vaersli-spiele/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Märli mit Martin: Wassili und die drei Bettler
+DTSTART;TZID=Europe/Zurich:20261217T153000
+DTEND;TZID=Europe/Zurich:20261217T163000
+DTSTAMP:20261203T033243Z
+UID:eventfrog-7506319191781181789@agenda-familles-berne
+DESCRIPTION:In unserem gemütlichen Keller erzählt Martin Frey traditione
+ lle Märchen der Gebrüder Grimm (ein längeres oder zwei kürzere).\nSour
+ ce : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/kinderthea
+ ter/maerli-mit-martin-wassili-und-die-drei-bettler-bern-750631919178118178
+ 9.html
+LOCATION:Famlienzentrum Bern\, Giacomettistrasse 2\, 3006 Bern
+URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/maerli-m
+ it-martin-wassili-und-die-drei-bettler-bern-7506319191781181789.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Adventsfenster in der Bibliothek
+DTSTART;TZID=Europe/Zurich:20261217T170000
+DTEND;TZID=Europe/Zurich:20261217T200000
+DTSTAMP:20261203T033243Z
+UID:kob-51617-202612171700@agenda-familles-berne
+DESCRIPTION:Wir laden Sie herzlich ein\, unser Adventsfenster zu entdecken
+  und gemeinsam einen Moment der Vorweihnachtszeit zu geniessen. Freuen Sie
+  sich auf eine winterliche Bilderbuchgeschichte für Kinder\,…\nSource :
+  Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/adventsfenster-in-
+ der-bibliothek/
+LOCATION:Bibliothek Wohlen mit Ludothek
+URL:https://www.kob.ch/veranstaltung/adventsfenster-in-der-bibliothek/
 END:VEVENT
 END:VCALENDAR
