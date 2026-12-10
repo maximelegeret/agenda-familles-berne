@@ -54,51 +54,10 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Die Schneekönigin
-DTSTART;TZID=Europe/Zurich:20261209T180000
-DTEND;TZID=Europe/Zurich:20261209T190000
-DTSTAMP:20261209T174330Z
-UID:buehnenbern-schneekonigin-202612091800@agenda-familles-berne
-DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
- Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
- z ist durch einen Splitter des Teufelsspiegels kalt geworden –…\nSourc
- e : Bühnen Bern\nhttps://buehnenbern.ch/spielplan/programm/schneekonigin/
-LOCATION:Stadttheater
-URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Die Schneekönigin
-DTSTART;TZID=Europe/Zurich:20261210T093000
-DTEND;TZID=Europe/Zurich:20261210T103000
-DTSTAMP:20261209T174330Z
-UID:buehnenbern-schneekonigin-202612100930@agenda-familles-berne
-DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
- Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
- z ist durch einen Splitter des Teufelsspiegels kalt geworden –…\nSourc
- e : Bühnen Bern\nhttps://buehnenbern.ch/spielplan/programm/schneekonigin/
-LOCATION:Stadttheater
-URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:5.- Bastelstunde: Weihnachtsbaum (3006 Bern)
-DTSTART;TZID=Europe/Zurich:20261210T153000
-DTEND;TZID=Europe/Zurich:20261210T163000
-DTSTAMP:20261209T174330Z
-UID:eventfrog-7506328247799391526@agenda-familles-berne
-DESCRIPTION:Basteln und Geschichten hören: Kinder gestalten kreative Werk
- e aus verschiedensten Materialien\, begleitet von Stephanie. Empfohlen ab 
- 4 Jahre\nSource : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltung
- en/kurs/5-bastelstunde-weihnachtsbaum-3006-bern-bern-7506328247799391526.h
- tml
-LOCATION:Famlienzentrum Bern\, Giacomettistrasse 2\, 3006 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kurs/5-bastelstunde-we
- ihnachtsbaum-3006-bern-bern-7506328247799391526.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Kids Day- Ein Coiffeurerlebnis für Kinder
 DTSTART;TZID=Europe/Zurich:20261211T100000
 DTEND;TZID=Europe/Zurich:20261211T170000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7532490873164053235@agenda-familles-berne
 DESCRIPTION:Kinder von 2 bis 8 Jahren erhalten Haarschnitt und geniessen l
  ustige Aktivitäten sowie eine Snackbar bei diesem Anlass.\nSource : Event
@@ -110,10 +69,26 @@ URL:https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltunge
  n/kids-day-ein-coiffeurerlebnis-fuer-kinder-bern-7532490873164053235.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtliche Übernachtung im Dschungel für Kinder
+DTSTART;TZID=Europe/Zurich:20261211T180000
+DTEND;TZID=Europe/Zurich:20261211T190000
+DTSTAMP:20261210T192148Z
+UID:tierpark-weihnachtliche-uebernachtung-im-dschungel-fuer-kinder-2026121
+ 11800@agenda-familles-berne
+DESCRIPTION:Ausverkauft. Übernachtung im Tierpark für Mädchen und Buben
+  zwischen 8 und 10 Jahren – Draussen ist es bereits dunkel und kalt\, im
+  Berner Dschungel aber angenehm warm und schön beleuchtet. Diese Nacht wi
+ rd den…\nSource : Tierpark Bern\nhttps://tierpark-bern.ch/event/weihnach
+ tliche-uebernachtung-im-dschungel-fuer-kinder/
+LOCATION:Tierpark Dählhölzli\, Tierparkweg 1\, 3005 Bern
+URL:https://tierpark-bern.ch/event/weihnachtliche-uebernachtung-im-dschung
+ el-fuer-kinder/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kunst-Tour für Kinder: Workshop Artur
 DTSTART;TZID=Europe/Zurich:20261212T101500
 DTEND;TZID=Europe/Zurich:20261212T121500
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:kmb-1255-202612121015@agenda-familles-berne
 DESCRIPTION:Erkunde gemeinsam mit anderen Kindern und Jugendlichen Kunst i
  m Museum sowie im öffentlichen Raum und gestalte selbst kreativ mit. Im A
@@ -126,14 +101,14 @@ BEGIN:VEVENT
 SUMMARY:Zauberlaterne im Pathé Westside
 DTSTART;TZID=Europe/Zurich:20261212T104500
 DTEND;TZID=Europe/Zurich:20261212T123000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7529585159475041192@agenda-familles-berne
 DESCRIPTION:Die Zauberlaterne ist ein Filmklub für Kinder von 6 bis 12 Ja
  hren. Hier entdecken sie – ohne ihre Eltern\, aber in Begleitung verantw
  ortungsbewusster Erwachsener – die Magie des Kinos.\nSource : Eventfrog
  \nhttps://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltungen/
  zauberlaterne-im-pathe-westside-bern-7529585159475041192.html
-LOCATION:CineABC\, Moserstrasse 24\, 3014 Bern
+LOCATION:CineABC\, Moserstr. 24\, 3014 Bern
 URL:https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltunge
  n/zauberlaterne-im-pathe-westside-bern-7529585159475041192.html
 END:VEVENT
@@ -141,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Kinderführung mit allen Sinnen
 DTSTART;TZID=Europe/Zurich:20261212T110000
 DTEND;TZID=Europe/Zurich:20261212T120000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:buehnenbern-58261-202612121100@agenda-familles-berne
 DESCRIPTION:Bühnen Bern bietet verschiedene Führungen an\, die einen Bli
  ck hinter die Kulissen ermöglichen und die Arbeit unseres Vierspartenhaus
@@ -154,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:KIDS DISCO - CHRISTMAS EDITION @LE PORTIER\, BERN
 DTSTART;TZID=Europe/Zurich:20261212T140000
 DTEND;TZID=Europe/Zurich:20261212T180000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7523363827817124226@agenda-familles-berne
 DESCRIPTION:Kinder feiern zu Weihnachtsliedern mit Spielen\, Tattoos\, Gli
  tzer und Unterhaltung in einer festlichen Disco voller Zauber.\nSource : E
@@ -170,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:MUETIG SY – 3 Märchen\, 3 Lieder\, 3 Bilder
 DTSTART;TZID=Europe/Zurich:20261212T143000
 DTEND;TZID=Europe/Zurich:20261212T153000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7523394198218742608@agenda-familles-berne
 DESCRIPTION:Plattentaufe mit drei Märchen\, drei Liedern und drei Bildern
  : Erzählkunst mit musikalischer Begleitung.\nSource : Eventfrog\nhttps://
@@ -182,10 +157,54 @@ URL:https://eventfrog.ch/de/p/kinderveranstaltungen/familienveranstaltunge
  n/muetig-sy-3-maerchen-3-lieder-3-bilder-bern-7523394198218742608.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261212T150000
+DTEND;TZID=Europe/Zurich:20261212T160000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612121500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bestiarium (Annina Mosimann)
+DTSTART;TZID=Europe/Zurich:20261212T160000
+DTEND;TZID=Europe/Zurich:20261212T170000
+DTSTAMP:20261210T192148Z
+UID:schlachthaus-7428-202612121600@agenda-familles-berne
+DESCRIPTION:Federn flattern\, Türen knarren\, Staub wird aufgewirbelt. In
+  der Küche pfeift die Teekanne vor sich hin\, oben auf dem Dachboden wart
+ en Geheimnisse auf ihre Entdeckung und tief unten im Keller…\nSource : S
+ chlachthaus Theater\nhttps://www.schlachthaus.ch/de/programm/annina-mosima
+ nn-bestiarium-7427/?s=7428
+LOCATION:Schlachthaus Theater – Theaterkeller\, Rathausgasse 20/22\, 301
+ 1 Bern
+URL:https://www.schlachthaus.ch/de/programm/annina-mosimann-bestiarium-742
+ 7/?s=7428
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261213T110000
+DTEND;TZID=Europe/Zurich:20261213T120000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612131100@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Новогодний праздник для детей
 DTSTART;TZID=Europe/Zurich:20261213T140000
 DTEND;TZID=Europe/Zurich:20261213T163000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7526028177635839952@agenda-familles-berne
 DESCRIPTION:Новогодний праздник с музыкой\, ве
  сельем и сказочными приключениями для д
@@ -196,10 +215,70 @@ URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kinderfest/-bern-75260
  28177635839952.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261213T150000
+DTEND;TZID=Europe/Zurich:20261213T160000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612131500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bestiarium (Annina Mosimann)
+DTSTART;TZID=Europe/Zurich:20261213T150000
+DTEND;TZID=Europe/Zurich:20261213T160000
+DTSTAMP:20261210T192148Z
+UID:schlachthaus-7429-202612131500@agenda-familles-berne
+DESCRIPTION:Federn flattern\, Türen knarren\, Staub wird aufgewirbelt. In
+  der Küche pfeift die Teekanne vor sich hin\, oben auf dem Dachboden wart
+ en Geheimnisse auf ihre Entdeckung und tief unten im Keller…\nSource : S
+ chlachthaus Theater\nhttps://www.schlachthaus.ch/de/programm/annina-mosima
+ nn-bestiarium-7427/?s=7429
+LOCATION:Schlachthaus Theater – Theaterkeller\, Rathausgasse 20/22\, 301
+ 1 Bern
+URL:https://www.schlachthaus.ch/de/programm/annina-mosimann-bestiarium-742
+ 7/?s=7429
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Munterbunt (Theater für die Allerjüngsten)
+DTSTART;TZID=Europe/Zurich:20261213T150000
+DTEND;TZID=Europe/Zurich:20261213T160000
+DTSTAMP:20261210T192148Z
+UID:schlachthaus-7590-202612131500@agenda-familles-berne
+DESCRIPTION:Wir werden ganz klein\, langsam kriechend\, wuselig krabbelnd
+ \, dann ein Sprung – und dann wieder ganz leise\, bespielen wir die Welt
+  unter unseren Füssen.\nSource : Schlachthaus Theater\nhttps://www.schlac
+ hthaus.ch/de/programm/theater-fuer-die-allerjuengsten-munterbunt-7589/?s=7
+ 590
+LOCATION:Schlachthaus Theater\, Rathausgasse 20/22\, 3011 Bern
+URL:https://www.schlachthaus.ch/de/programm/theater-fuer-die-allerjuengste
+ n-munterbunt-7589/?s=7590
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Munterbunt (Theater für die Allerjüngsten)
+DTSTART;TZID=Europe/Zurich:20261213T150000
+DTEND;TZID=Europe/Zurich:20261213T160000
+DTSTAMP:20261210T192148Z
+UID:schlachthaus-7622-202612131500@agenda-familles-berne
+DESCRIPTION:Hier gibt es kein Gestern und kein Morgen. Minuten und Stunden
+  können sich lang oder kurz anfühlen. Unser Körper und unsere Gefühle 
+ können verändern\, wie wir die Zeit erleben.\nSource : Schlachthaus Thea
+ ter\nhttps://www.schlachthaus.ch/de/programm/theater-fuer-die-allerjuengst
+ en-munterbunt-7597/?s=7622
+LOCATION:Schlachthaus Theater\, Rathausgasse 20/22\, 3011 Bern
+URL:https://www.schlachthaus.ch/de/programm/theater-fuer-die-allerjuengste
+ n-munterbunt-7597/?s=7622
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ART MINI – Kleine Bühne VISAVIS
 DTSTART;TZID=Europe/Zurich:20261213T150000
 DTEND;TZID=Europe/Zurich:20261213T160000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7523397618547852612@agenda-familles-berne
 DESCRIPTION:Karton wird zum Spielgefährten: Die Kleinsten und ihre Beglei
  tpersonen erkunden gemeinsam neue Formen\, Klänge und Möglichkeiten.\nSo
@@ -215,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261215T093000
 DTEND;TZID=Europe/Zurich:20261215T103000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:buehnenbern-schneekonigin-202612150930@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -225,10 +304,26 @@ LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Kinder basteln für die Tierpark-Tiere
+DTSTART;TZID=Europe/Zurich:20261216T140000
+DTEND;TZID=Europe/Zurich:20261216T163000
+DTSTAMP:20261210T192148Z
+UID:tierpark-kinder-basteln-fuer-die-daehlhoelzli-tiere-202612161400@agend
+ a-familles-berne
+DESCRIPTION:Kinder basteln unter fachkundiger Anleitung Beschäftigungsobj
+ ekte für die Tiere und dürfen dann beim «Auspacken» zuschauen. – An 
+ diesem Tag darfst du mithelfen\, etwas für Affen\, Fische oder…\nSource
+  : Tierpark Bern\nhttps://tierpark-bern.ch/event/kinder-basteln-fuer-die-d
+ aehlhoelzli-tiere/
+LOCATION:Tierpark Dählhölzli\, Tierparkweg 1\, 3005 Bern
+URL:https://tierpark-bern.ch/event/kinder-basteln-fuer-die-daehlhoelzli-ti
+ ere/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tierzeichnen
 DTSTART;TZID=Europe/Zurich:20261216T140000
 DTEND;TZID=Europe/Zurich:20261216T160000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:nmbe-tierzeichnen-202612161400@agenda-familles-berne
 DESCRIPTION:Für alle\, die gerne zeichnen und es noch besser können woll
  en. Zeichen- und Malwerkstatt für Gross und Klein\, für Neulinge und Ge
@@ -241,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:Theaternachmittag für Kids
 DTSTART;TZID=Europe/Zurich:20261216T143000
 DTEND;TZID=Europe/Zurich:20261216T160000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:mueze-theaternachmittag-fuer-kids-16-12-2026-1430@agenda-familles-bern
  e
 DESCRIPTION:Wir spielen Theater!\nSource : MüZe Muri-Gümligen\nhttps://w
@@ -253,10 +348,24 @@ URL:https://www.mueze-muri-guemligen.ch/veranstaltungen/theaternachmittag-
  fuer-kids-16-12-2026/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261216T150000
+DTEND;TZID=Europe/Zurich:20261216T160000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612161500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tierzeichnen abends
 DTSTART;TZID=Europe/Zurich:20261216T180000
 DTEND;TZID=Europe/Zurich:20261216T200000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:nmbe-tierzeichnen-abends-202612161800@agenda-familles-berne
 DESCRIPTION:Für alle\, die gerne zeichnen und es noch besser können woll
  en. Zeichen- und Malwerkstatt für Gross und Klein\, für Neulinge und Ge
@@ -269,7 +378,7 @@ BEGIN:VEVENT
 SUMMARY:Märli mit Martin: Wassili und die drei Bettler
 DTSTART;TZID=Europe/Zurich:20261217T153000
 DTEND;TZID=Europe/Zurich:20261217T163000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7506319191781181789@agenda-familles-berne
 DESCRIPTION:In unserem gemütlichen Keller erzählt Martin Frey traditione
  lle Märchen der Gebrüder Grimm (ein längeres oder zwei kürzere).\nSour
@@ -284,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:Kinderführung mit allen Sinnen
 DTSTART;TZID=Europe/Zurich:20261219T110000
 DTEND;TZID=Europe/Zurich:20261219T120000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:buehnenbern-58262-202612191100@agenda-familles-berne
 DESCRIPTION:Bühnen Bern bietet verschiedene Führungen an\, die einen Bli
  ck hinter die Kulissen ermöglichen und die Arbeit unseres Vierspartenhaus
@@ -297,7 +406,7 @@ BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261219T110000
 DTEND;TZID=Europe/Zurich:20261219T120000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7523691113498030718@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -312,7 +421,7 @@ BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261219T140000
 DTEND;TZID=Europe/Zurich:20261219T150000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7523691058162627234@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -324,10 +433,24 @@ URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/pica-poc
  o-bern-7523691058162627234.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261219T150000
+DTEND;TZID=Europe/Zurich:20261219T160000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612191500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Santa's Workshop (for 4-9 year olds)
 DTSTART;TZID=Europe/Zurich:20261220T100000
 DTEND;TZID=Europe/Zurich:20261220T120000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7531749359790110387@agenda-familles-berne
 DESCRIPTION:Join us for Santa's Workshop!\nSource : Eventfrog\nhttps://eve
  ntfrog.ch/en/p/events-for-children/holiday-programme/santa-s-workshop-for-
@@ -337,10 +460,24 @@ URL:https://eventfrog.ch/en/p/events-for-children/holiday-programme/santa-
  s-workshop-for-4-9-year-olds-bern-7531749359790110387.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261220T110000
+DTEND;TZID=Europe/Zurich:20261220T120000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612201100@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261220T110000
 DTEND;TZID=Europe/Zurich:20261220T120000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7523691197212151198@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -355,7 +492,7 @@ BEGIN:VEVENT
 SUMMARY:Pica & Poco
 DTSTART;TZID=Europe/Zurich:20261220T140000
 DTEND;TZID=Europe/Zurich:20261220T150000
-DTSTAMP:20261209T174330Z
+DTSTAMP:20261210T192148Z
 UID:eventfrog-7523691289591701744@agenda-familles-berne
 DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
  n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
@@ -365,5 +502,119 @@ DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
 LOCATION:Theater Matte\, Mattenenge 1\, 3011 Bern
 URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/pica-poc
  o-bern-7523691289591701744.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261220T150000
+DTEND;TZID=Europe/Zurich:20261220T160000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612201500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bestiarium (Annina Mosimann)
+DTSTART;TZID=Europe/Zurich:20261220T150000
+DTEND;TZID=Europe/Zurich:20261220T160000
+DTSTAMP:20261210T192148Z
+UID:schlachthaus-7431-202612201500@agenda-familles-berne
+DESCRIPTION:Federn flattern\, Türen knarren\, Staub wird aufgewirbelt. In
+  der Küche pfeift die Teekanne vor sich hin\, oben auf dem Dachboden wart
+ en Geheimnisse auf ihre Entdeckung und tief unten im Keller…\nSource : S
+ chlachthaus Theater\nhttps://www.schlachthaus.ch/de/programm/annina-mosima
+ nn-bestiarium-7427/?s=7431
+LOCATION:Schlachthaus Theater – Theaterkeller\, Rathausgasse 20/22\, 301
+ 1 Bern
+URL:https://www.schlachthaus.ch/de/programm/annina-mosimann-bestiarium-742
+ 7/?s=7431
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Munterbunt (Theater für die Allerjüngsten)
+DTSTART;TZID=Europe/Zurich:20261220T150000
+DTEND;TZID=Europe/Zurich:20261220T160000
+DTSTAMP:20261210T192148Z
+UID:schlachthaus-7604-202612201500@agenda-familles-berne
+DESCRIPTION:Wie fliegt es? Welche Töne bringt es hervor? Welche Bewegunge
+ n entstehen aus einem einzigen Blatt? Wir falten\, knüllen\, reissen\, we
+ rfen und bauen. Wir beobachten den Weg des Zeitungspapiers\, wenn…\nSour
+ ce : Schlachthaus Theater\nhttps://www.schlachthaus.ch/de/programm/theater
+ -fuer-die-allerjuengsten-munterbunt-7603/?s=7604
+LOCATION:Schlachthaus Theater\, Rathausgasse 20/22\, 3011 Bern
+URL:https://www.schlachthaus.ch/de/programm/theater-fuer-die-allerjuengste
+ n-munterbunt-7603/?s=7604
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Munterbunt (Theater für die Allerjüngsten)
+DTSTART;TZID=Europe/Zurich:20261220T150000
+DTEND;TZID=Europe/Zurich:20261220T160000
+DTSTAMP:20261210T192148Z
+UID:schlachthaus-7623-202612201500@agenda-familles-berne
+DESCRIPTION:Hier gibt es kein Gestern und kein Morgen. Minuten und Stunden
+  können sich lang oder kurz anfühlen. Unser Körper und unsere Gefühle 
+ können verändern\, wie wir die Zeit erleben.\nSource : Schlachthaus Thea
+ ter\nhttps://www.schlachthaus.ch/de/programm/theater-fuer-die-allerjuengst
+ en-munterbunt-7597/?s=7623
+LOCATION:Schlachthaus Theater\, Rathausgasse 20/22\, 3011 Bern
+URL:https://www.schlachthaus.ch/de/programm/theater-fuer-die-allerjuengste
+ n-munterbunt-7597/?s=7623
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261223T150000
+DTEND;TZID=Europe/Zurich:20261223T160000
+DTSTAMP:20261210T192148Z
+UID:puppentheater-act79-202612231500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weihnachten für ALLE
+DTSTART;TZID=Europe/Zurich:20261224T090000
+DTEND;TZID=Europe/Zurich:20261224T100000
+DTSTAMP:20261210T192148Z
+UID:tierpark-weihnachten-fuer-alle-2-202612240900@agenda-familles-berne
+DESCRIPTION:Tierische Entspannung für Sie\, Kinderschminken und kleine U
+ ̈berraschungen für die Tiere – Suchen Sie ein Plätzchen\, wo Ihren K
+ indern die lange Wartezeit auf die Bescherung wie im Flug vergeht?…\nSou
+ rce : Tierpark Bern\nhttps://tierpark-bern.ch/event/weihnachten-fuer-alle-
+ 2/
+LOCATION:Tierpark Dählhölzli\, Tierparkweg 1\, 3005 Bern
+URL:https://tierpark-bern.ch/event/weihnachten-fuer-alle-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Führung für Kinder und Familien
+DTSTART;TZID=Europe/Zurich:20261224T110000
+DTEND;TZID=Europe/Zurich:20261224T120000
+DTSTAMP:20261210T192148Z
+UID:buehnenbern-58256-202612241100@agenda-familles-berne
+DESCRIPTION:Bühnen Bern bietet verschiedene Führungen an\, die einen Bli
+ ck hinter die Kulissen ermöglichen und die Arbeit unseres Vierspartenhaus
+ es erlebbar machen. Entdecken Sie die spannende Welt von…\nSource : Büh
+ nen Bern\nhttps://buehnenbern.ch/spielplan/programm/fuhrungen/58256
+LOCATION:Stadttheater
+URL:https://buehnenbern.ch/spielplan/programm/fuhrungen/58256
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Schneekönigin
+DTSTART;TZID=Europe/Zurich:20261224T140000
+DTEND;TZID=Europe/Zurich:20261224T150000
+DTSTAMP:20261210T192148Z
+UID:buehnenbern-schneekonigin-202612241400@agenda-familles-berne
+DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
+ Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
+ z ist durch einen Splitter des Teufelsspiegels kalt geworden –…\nSourc
+ e : Bühnen Bern\nhttps://buehnenbern.ch/spielplan/programm/schneekonigin/
+LOCATION:Stadttheater
+URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 END:VCALENDAR
