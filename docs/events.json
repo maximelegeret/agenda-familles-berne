@@ -1,15 +1,15 @@
 {
-  "mis_a_jour": "2026-12-13T19:54+01:00",
+  "mis_a_jour": "2026-12-14T21:32+01:00",
   "sources": [
     {
       "nom": "Kornhausbibliotheken",
       "ok": true,
-      "nb": 191
+      "nb": 192
     },
     {
       "nom": "Creaviva (Zentrum Paul Klee)",
       "ok": true,
-      "nb": 43
+      "nb": 42
     },
     {
       "nom": "MuseumsQuartier Bern",
@@ -29,12 +29,12 @@
     {
       "nom": "Berner Puppen Theater",
       "ok": true,
-      "nb": 43
+      "nb": 41
     },
     {
       "nom": "Schlachthaus Theater",
       "ok": true,
-      "nb": 19
+      "nb": 16
     },
     {
       "nom": "Tierpark Bern",
@@ -93,7 +93,7 @@
       "inscription_requise": null,
       "categorie": "atelier",
       "type": "offre régulière",
-      "repetition": "du mardi au dimanche 10:00–17:00",
+      "repetition": "tous les jours 10:00–17:00",
       "ville": "Berne",
       "licence": "",
       "autres_sources": []
@@ -118,7 +118,7 @@
       "inscription_requise": null,
       "categorie": "atelier",
       "type": "offre régulière",
-      "repetition": "du mardi au vendredi 14:00–15:00, 16:00–17:00 · samedi et dimanche 12:00–13:00, 14:00–15:00, 16:00–17:00",
+      "repetition": "lundi, samedi et dimanche 12:00–13:00, 14:00–15:00, 16:00–17:00 · du mardi au vendredi 14:00–15:00, 16:00–17:00",
       "ville": "Berne",
       "licence": "",
       "autres_sources": []
@@ -176,7 +176,7 @@
     {
       "id": "regulier-punktli-spielzimmer",
       "titre": "Pünktli – Spielzimmer",
-      "debut": "2026-12-13T00:00",
+      "debut": "2026-12-14T00:00",
       "lieu_nom": "MüZe Muri-Gümligen (Thoracherhus)",
       "source": "MüZe Muri-Gümligen",
       "url_source": "https://www.mueze-muri-guemligen.ch/treffpunkt/puenktli/",
