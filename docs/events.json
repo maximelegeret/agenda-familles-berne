@@ -1,15 +1,15 @@
 {
-  "mis_a_jour": "2026-12-14T21:32+01:00",
+  "mis_a_jour": "2026-12-16T01:06+01:00",
   "sources": [
     {
       "nom": "Kornhausbibliotheken",
       "ok": true,
-      "nb": 192
+      "nb": 185
     },
     {
       "nom": "Creaviva (Zentrum Paul Klee)",
       "ok": true,
-      "nb": 42
+      "nb": 45
     },
     {
       "nom": "MuseumsQuartier Bern",
@@ -24,7 +24,7 @@
     {
       "nom": "Bühnen Bern",
       "ok": true,
-      "nb": 6
+      "nb": 5
     },
     {
       "nom": "Berner Puppen Theater",
@@ -76,12 +76,12 @@
     {
       "id": "creaviva-14557-regulier",
       "titre": "Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt",
-      "debut": "2026-12-15T10:00",
+      "debut": "2026-12-16T10:00",
       "lieu_nom": "Creaviva, Zentrum Paul Klee",
       "source": "Creaviva (Zentrum Paul Klee)",
       "url_source": "https://zpk.org/de/kreativ-verweilen/licht-und-schatten",
       "description_courte": "Wir gestalten im Dezember ein Teelicht und ritzen feine Muster in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und überraschende Formen, die im Zusammenspiel mit dem Licht zum… Täglich zwischen 10:00–17:00 · Loft im Creaviva",
-      "fin": "2026-12-15T17:00",
+      "fin": "2026-12-16T17:00",
       "adresse": "Monument im Fruchtland 3, 3006 Bern",
       "latitude": null,
       "longitude": null,
@@ -94,31 +94,6 @@
       "categorie": "atelier",
       "type": "offre régulière",
       "repetition": "tous les jours 10:00–17:00",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
-    {
-      "id": "creaviva-14270-regulier",
-      "titre": "Winterbaum: Workshop Offenes Atelier",
-      "debut": "2026-12-15T14:00",
-      "lieu_nom": "Creaviva, Zentrum Paul Klee",
-      "source": "Creaviva (Zentrum Paul Klee)",
-      "url_source": "https://zpk.org/de/workshop/winterbaum",
-      "description_courte": "Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Schablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliessen. Es beginnt zu schneien und mit etwas Salz entstehen… Atelier 1",
-      "fin": "2026-12-15T15:00",
-      "adresse": "Monument im Fruchtland 3, 3006 Bern",
-      "latitude": null,
-      "longitude": null,
-      "age_min": 4,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "Ab 4 J. bis ins hohe Alter",
-      "prix": "18 CHF",
-      "inscription_requise": null,
-      "categorie": "atelier",
-      "type": "offre régulière",
-      "repetition": "lundi, samedi et dimanche 12:00–13:00, 14:00–15:00, 16:00–17:00 · du mardi au vendredi 14:00–15:00, 16:00–17:00",
       "ville": "Berne",
       "licence": "",
       "autres_sources": []
@@ -144,6 +119,31 @@
       "categorie": "atelier",
       "type": "offre régulière",
       "repetition": "mercredi 14:00–16:00",
+      "ville": "Berne",
+      "licence": "",
+      "autres_sources": []
+    },
+    {
+      "id": "creaviva-14270-regulier",
+      "titre": "Winterbaum: Workshop Offenes Atelier",
+      "debut": "2026-12-16T14:00",
+      "lieu_nom": "Creaviva, Zentrum Paul Klee",
+      "source": "Creaviva (Zentrum Paul Klee)",
+      "url_source": "https://zpk.org/de/workshop/winterbaum",
+      "description_courte": "Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Schablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliessen. Es beginnt zu schneien und mit etwas Salz entstehen… Atelier 1",
+      "fin": "2026-12-16T15:00",
+      "adresse": "Monument im Fruchtland 3, 3006 Bern",
+      "latitude": null,
+      "longitude": null,
+      "age_min": 4,
+      "age_max": null,
+      "age_source": "fourni",
+      "age_texte": "Ab 4 J. bis ins hohe Alter",
+      "prix": "18 CHF",
+      "inscription_requise": null,
+      "categorie": "atelier",
+      "type": "offre régulière",
+      "repetition": "lundi, samedi et dimanche 12:00–13:00, 14:00–15:00, 16:00–17:00 · du mardi au vendredi 14:00–15:00, 16:00–17:00",
       "ville": "Berne",
       "licence": "",
       "autres_sources": []
@@ -176,7 +176,7 @@
     {
       "id": "regulier-punktli-spielzimmer",
       "titre": "Pünktli – Spielzimmer",
-      "debut": "2026-12-14T00:00",
+      "debut": "2026-12-16T00:00",
       "lieu_nom": "MüZe Muri-Gümligen (Thoracherhus)",
       "source": "MüZe Muri-Gümligen",
       "url_source": "https://www.mueze-muri-guemligen.ch/treffpunkt/puenktli/",
@@ -200,56 +200,6 @@
     }
   ],
   "evenements": [
-    {
-      "id": "buehnenbern-schneekonigin-202612150930",
-      "titre": "Die Schneekönigin",
-      "debut": "2026-12-15T09:30",
-      "lieu_nom": "Stadttheater",
-      "source": "Bühnen Bern",
-      "url_source": "https://buehnenbern.ch/spielplan/programm/schneekonigin/",
-      "description_courte": "Kalt ist die Welt der Schneekönigin, und kalt ist ihr Herz. Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Herz ist durch einen Splitter des Teufelsspiegels kalt geworden –…",
-      "fin": null,
-      "adresse": "",
-      "latitude": null,
-      "longitude": null,
-      "age_min": 8,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "Ab 8 Jahren",
-      "prix": "inconnu",
-      "inscription_requise": null,
-      "categorie": "spectacle",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
-    {
-      "id": "kob-25361-202612151500",
-      "titre": "Bilderbuchgeschichte mit Joachim Flach und Charly",
-      "debut": "2026-12-15T15:00",
-      "lieu_nom": "Bibliothek Worb",
-      "source": "Kornhausbibliotheken",
-      "url_source": "https://www.kob.ch/veranstaltung/bilderbuchgeschichte-mit-joachim-flach/",
-      "description_courte": "Bilderbuchgeschichte mit Joachim Flach und Charly. Geeignet für Kinder ab drei Jahren in Begleitung einer erwachsenen Person.",
-      "fin": "2026-12-15T15:30",
-      "adresse": "",
-      "latitude": null,
-      "longitude": null,
-      "age_min": 3,
-      "age_max": null,
-      "age_source": "fourni",
-      "age_texte": "ab drei Jahren",
-      "prix": "inconnu",
-      "inscription_requise": null,
-      "categorie": "conte",
-      "type": "événement",
-      "repetition": "",
-      "ville": "Berne",
-      "licence": "",
-      "autres_sources": []
-    },
     {
       "id": "kob-20165-202612161000",
       "titre": "Värsli-Zyt",
@@ -1300,7 +1250,7 @@
       "age_max": null,
       "age_source": "fourni",
       "age_texte": "Ab 8 Jahren",
-      "prix": "inconnu",
+      "prix": "10–37 CHF",
       "inscription_requise": null,
       "categorie": "spectacle",
       "type": "événement",
