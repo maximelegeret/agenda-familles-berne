@@ -54,53 +54,10 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Santa's Workshop (for 4-9 year olds)
-DTSTART;TZID=Europe/Zurich:20261220T100000
-DTEND;TZID=Europe/Zurich:20261220T120000
-DTSTAMP:20261220T095813Z
-UID:eventfrog-7531749359790110387@agenda-familles-berne
-DESCRIPTION:Join us for Santa's Workshop!\nSource : Eventfrog\nhttps://eve
- ntfrog.ch/en/p/events-for-children/holiday-programme/santa-s-workshop-for-
- 4-9-year-olds-bern-7531749359790110387.html
-LOCATION:ESP Bern\, Weissenbühlweg 26\, 3007 Bern
-URL:https://eventfrog.ch/en/p/events-for-children/holiday-programme/santa-
- s-workshop-for-4-9-year-olds-bern-7531749359790110387.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pica & Poco
-DTSTART;TZID=Europe/Zurich:20261220T110000
-DTEND;TZID=Europe/Zurich:20261220T120000
-DTSTAMP:20261220T095813Z
-UID:eventfrog-7523691197212151198@agenda-familles-berne
-DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
- n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
-  ganze Familie. Von und mit Livia Franz und Markus Maria Enggist.\nSource 
- : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater
- /pica-poco-bern-7523691197212151198.html
-LOCATION:Theater Matte\, Mattenenge 1\, 3011 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/pica-poc
- o-bern-7523691197212151198.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pica & Poco
-DTSTART;TZID=Europe/Zurich:20261220T140000
-DTEND;TZID=Europe/Zurich:20261220T150000
-DTSTAMP:20261220T095813Z
-UID:eventfrog-7523691289591701744@agenda-familles-berne
-DESCRIPTION:Ein heiteres und liebevolles Theatererlebnis für alle Mensche
- n ab 3 Jahren. Mit Humor\, Poesie und jeder Menge Entdeckungslust für die
-  ganze Familie. Von und mit Livia Franz und Markus Maria Enggist.\nSource 
- : Eventfrog\nhttps://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater
- /pica-poco-bern-7523691289591701744.html
-LOCATION:Theater Matte\, Mattenenge 1\, 3011 Bern
-URL:https://eventfrog.ch/de/p/kinderveranstaltungen/kindertheater/pica-poc
- o-bern-7523691289591701744.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Wo Kinder mitreden: Workshop Creaviva Club
 DTSTART;TZID=Europe/Zurich:20261223T140000
 DTEND;TZID=Europe/Zurich:20261223T160000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-9385-202612231400@agenda-familles-berne
 DESCRIPTION:Einmal wöchentlich treffen sich Kinder ab 9 Jahren am Mittwoc
  hnachmittag im Atelier und setzen eigene Projekte um. Wir freuen uns über
@@ -112,10 +69,38 @@ LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
 URL:https://zpk.org/de/workshop/wo-kinder-mitreden
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wiehnachte für d'Alina
+DTSTART;TZID=Europe/Zurich:20261223T150000
+DTEND;TZID=Europe/Zurich:20261223T160000
+DTSTAMP:20261221T113709Z
+UID:puppentheater-act79-202612231500@agenda-familles-berne
+DESCRIPTION:Syrien. Winter. Gleissendes Wüstenlicht. Dann\, eine mondfins
+ tere Nacht. Ein heller Stern erscheint am Himmel. Ein junges Paar\, die ho
+ chschwangere Mara und ihr Mann\, der Schreiner Yussuf\, werden…\nSource 
+ : Berner Puppen Theater\nhttps://www.berner-puppentheater.ch/kinderprogram
+ m/?act=79
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=79
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weihnachten für ALLE
+DTSTART;TZID=Europe/Zurich:20261224T090000
+DTEND;TZID=Europe/Zurich:20261224T100000
+DTSTAMP:20261221T113709Z
+UID:tierpark-weihnachten-fuer-alle-2-202612240900@agenda-familles-berne
+DESCRIPTION:Tierische Entspannung für Sie\, Kinderschminken und kleine U
+ ̈berraschungen für die Tiere – Suchen Sie ein Plätzchen\, wo Ihren K
+ indern die lange Wartezeit auf die Bescherung wie im Flug vergeht?…\nSou
+ rce : Tierpark Bern\nhttps://tierpark-bern.ch/event/weihnachten-fuer-alle-
+ 2/
+LOCATION:Tierpark Dählhölzli\, Tierparkweg 1\, 3005 Bern
+URL:https://tierpark-bern.ch/event/weihnachten-fuer-alle-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Führung für Kinder und Familien
 DTSTART;TZID=Europe/Zurich:20261224T110000
 DTEND;TZID=Europe/Zurich:20261224T120000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:buehnenbern-58256-202612241100@agenda-familles-berne
 DESCRIPTION:Bühnen Bern bietet verschiedene Führungen an\, die einen Bli
  ck hinter die Kulissen ermöglichen und die Arbeit unseres Vierspartenhaus
@@ -128,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261224T140000
 DTEND;TZID=Europe/Zurich:20261224T150000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:buehnenbern-schneekonigin-202612241400@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -141,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:Tiergeschichten aus dem Naturlabor
 DTSTART;TZID=Europe/Zurich:20261226T140000
 DTEND;TZID=Europe/Zurich:20261226T144000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:mqb-tiergeschichten-aus-dem-naturlabor-202612261400@agenda-familles-be
  rne
 DESCRIPTION:Was für ein Theater in unserem Naturlabor! Das Forschungsteam
@@ -156,7 +141,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261226T150000
 DTEND;TZID=Europe/Zurich:20261226T160000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:buehnenbern-schneekonigin-202612261500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -169,7 +154,7 @@ BEGIN:VEVENT
 SUMMARY:Tiergeschichten aus dem Naturlabor
 DTSTART;TZID=Europe/Zurich:20261226T153000
 DTEND;TZID=Europe/Zurich:20261226T161000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:mqb-tiergeschichten-aus-dem-naturlabor-202612261530@agenda-familles-be
  rne
 DESCRIPTION:Was für ein Theater in unserem Naturlabor! Das Forschungsteam
@@ -184,7 +169,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261226T180000
 DTEND;TZID=Europe/Zurich:20261226T190000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:buehnenbern-schneekonigin-202612261800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -197,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270101T120000
 DTEND;TZID=Europe/Zurich:20270101T130000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701011200@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -211,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270101T140000
 DTEND;TZID=Europe/Zurich:20270101T150000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701011400@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -225,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270101T160000
 DTEND;TZID=Europe/Zurich:20270101T170000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701011600@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -239,7 +224,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270102T120000
 DTEND;TZID=Europe/Zurich:20270102T130000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701021200@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -253,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270102T140000
 DTEND;TZID=Europe/Zurich:20270102T150000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701021400@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -267,7 +252,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T150000
 DTEND;TZID=Europe/Zurich:20270102T160000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:buehnenbern-schneekonigin-202701021500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -280,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270102T160000
 DTEND;TZID=Europe/Zurich:20270102T170000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701021600@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -294,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T180000
 DTEND;TZID=Europe/Zurich:20270102T190000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:buehnenbern-schneekonigin-202701021800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -307,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270103T120000
 DTEND;TZID=Europe/Zurich:20270103T130000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701031200@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -321,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270103T140000
 DTEND;TZID=Europe/Zurich:20270103T150000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701031400@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -335,7 +320,7 @@ BEGIN:VEVENT
 SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20270103T160000
 DTEND;TZID=Europe/Zurich:20270103T170000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:creaviva-14639-202701031600@agenda-familles-berne
 DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
  iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
@@ -349,7 +334,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270103T180000
 DTEND;TZID=Europe/Zurich:20270103T190000
-DTSTAMP:20261220T095813Z
+DTSTAMP:20261221T113709Z
 UID:buehnenbern-schneekonigin-202701031800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
