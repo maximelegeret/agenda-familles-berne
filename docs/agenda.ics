@@ -54,36 +54,10 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Führung für Kinder und Familien
-DTSTART;TZID=Europe/Zurich:20261224T110000
-DTEND;TZID=Europe/Zurich:20261224T120000
-DTSTAMP:20261224T111803Z
-UID:buehnenbern-58256-202612241100@agenda-familles-berne
-DESCRIPTION:Bühnen Bern bietet verschiedene Führungen an\, die einen Bli
- ck hinter die Kulissen ermöglichen und die Arbeit unseres Vierspartenhaus
- es erlebbar machen. Entdecken Sie die spannende Welt von…\nSource : Büh
- nen Bern\nhttps://buehnenbern.ch/spielplan/programm/fuhrungen/58256
-LOCATION:Stadttheater
-URL:https://buehnenbern.ch/spielplan/programm/fuhrungen/58256
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Die Schneekönigin
-DTSTART;TZID=Europe/Zurich:20261224T140000
-DTEND;TZID=Europe/Zurich:20261224T150000
-DTSTAMP:20261224T111803Z
-UID:buehnenbern-schneekonigin-202612241400@agenda-familles-berne
-DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
- Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
- z ist durch einen Splitter des Teufelsspiegels kalt geworden –…\nSourc
- e : Bühnen Bern\nhttps://buehnenbern.ch/spielplan/programm/schneekonigin/
-LOCATION:Stadttheater
-URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261226T100000
 DTEND;TZID=Europe/Zurich:20261226T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14557-202612261000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -98,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261226T120000
 DTEND;TZID=Europe/Zurich:20261226T130000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612261200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -112,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261226T140000
 DTEND;TZID=Europe/Zurich:20261226T150000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612261400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -126,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:Tiergeschichten aus dem Naturlabor
 DTSTART;TZID=Europe/Zurich:20261226T140000
 DTEND;TZID=Europe/Zurich:20261226T144000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:mqb-tiergeschichten-aus-dem-naturlabor-202612261400@agenda-familles-be
  rne
 DESCRIPTION:Was für ein Theater in unserem Naturlabor! Das Forschungsteam
@@ -141,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261226T150000
 DTEND;TZID=Europe/Zurich:20261226T160000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:buehnenbern-schneekonigin-202612261500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -154,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:Tiergeschichten aus dem Naturlabor
 DTSTART;TZID=Europe/Zurich:20261226T153000
 DTEND;TZID=Europe/Zurich:20261226T161000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:mqb-tiergeschichten-aus-dem-naturlabor-202612261530@agenda-familles-be
  rne
 DESCRIPTION:Was für ein Theater in unserem Naturlabor! Das Forschungsteam
@@ -169,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261226T160000
 DTEND;TZID=Europe/Zurich:20261226T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612261600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -183,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261226T180000
 DTEND;TZID=Europe/Zurich:20261226T190000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:buehnenbern-schneekonigin-202612261800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -196,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261227T100000
 DTEND;TZID=Europe/Zurich:20261227T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14557-202612271000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -211,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261227T120000
 DTEND;TZID=Europe/Zurich:20261227T130000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612271200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -225,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261227T140000
 DTEND;TZID=Europe/Zurich:20261227T150000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612271400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -239,7 +213,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261227T160000
 DTEND;TZID=Europe/Zurich:20261227T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612271600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -253,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261228T100000
 DTEND;TZID=Europe/Zurich:20261228T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14557-202612281000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -268,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261228T120000
 DTEND;TZID=Europe/Zurich:20261228T130000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612281200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -282,7 +256,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261228T140000
 DTEND;TZID=Europe/Zurich:20261228T150000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612281400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -296,7 +270,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261228T160000
 DTEND;TZID=Europe/Zurich:20261228T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612281600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -310,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261229T100000
 DTEND;TZID=Europe/Zurich:20261229T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14557-202612291000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -325,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261229T140000
 DTEND;TZID=Europe/Zurich:20261229T150000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612291400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -339,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261229T160000
 DTEND;TZID=Europe/Zurich:20261229T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612291600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -353,7 +327,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261230T100000
 DTEND;TZID=Europe/Zurich:20261230T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14557-202612301000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -368,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261230T140000
 DTEND;TZID=Europe/Zurich:20261230T150000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612301400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -382,7 +356,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261230T160000
 DTEND;TZID=Europe/Zurich:20261230T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612301600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -396,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261231T100000
 DTEND;TZID=Europe/Zurich:20261231T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14557-202612311000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -411,7 +385,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261231T120000
 DTEND;TZID=Europe/Zurich:20261231T130000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612311200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -425,7 +399,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261231T140000
 DTEND;TZID=Europe/Zurich:20261231T150000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612311400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -439,7 +413,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261231T160000
 DTEND;TZID=Europe/Zurich:20261231T170000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:creaviva-14270-202612311600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -450,80 +424,10 @@ LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
 URL:https://zpk.org/de/workshop/winterbaum
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270101T120000
-DTEND;TZID=Europe/Zurich:20270101T130000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701011200@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270101T140000
-DTEND;TZID=Europe/Zurich:20270101T150000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701011400@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270101T160000
-DTEND;TZID=Europe/Zurich:20270101T170000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701011600@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270102T120000
-DTEND;TZID=Europe/Zurich:20270102T130000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701021200@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270102T140000
-DTEND;TZID=Europe/Zurich:20270102T150000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701021400@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T150000
 DTEND;TZID=Europe/Zurich:20270102T160000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:buehnenbern-schneekonigin-202701021500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -533,24 +437,10 @@ LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270102T160000
-DTEND;TZID=Europe/Zurich:20270102T170000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701021600@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T180000
 DTEND;TZID=Europe/Zurich:20270102T190000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:buehnenbern-schneekonigin-202701021800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -560,52 +450,10 @@ LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270103T120000
-DTEND;TZID=Europe/Zurich:20270103T130000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701031200@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270103T140000
-DTEND;TZID=Europe/Zurich:20270103T150000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701031400@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270103T160000
-DTEND;TZID=Europe/Zurich:20270103T170000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701031600@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270103T180000
 DTEND;TZID=Europe/Zurich:20270103T190000
-DTSTAMP:20261224T111803Z
+DTSTAMP:20261225T112355Z
 UID:buehnenbern-schneekonigin-202701031800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -613,89 +461,5 @@ DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz.
  e : Bühnen Bern\nhttps://buehnenbern.ch/spielplan/programm/schneekonigin/
 LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270105T140000
-DTEND;TZID=Europe/Zurich:20270105T150000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701051400@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270105T160000
-DTEND;TZID=Europe/Zurich:20270105T170000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701051600@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270106T140000
-DTEND;TZID=Europe/Zurich:20270106T150000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701061400@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270106T160000
-DTEND;TZID=Europe/Zurich:20270106T170000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701061600@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270107T140000
-DTEND;TZID=Europe/Zurich:20270107T150000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701071400@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wege ins neue Jahr: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20270107T160000
-DTEND;TZID=Europe/Zurich:20270107T170000
-DTSTAMP:20261224T111803Z
-UID:creaviva-14639-202701071600@agenda-familles-berne
-DESCRIPTION:Im Januar gestalten wir farbige Felder und lassen Wege durch d
- iese Felder und Landschaften entstehen\, auf denen wir gedanklich die bras
- ilianische Umgebung erkunden. Atelier 1\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/workshop/wege-ins-neue-jahr
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/wege-ins-neue-jahr
 END:VEVENT
 END:VCALENDAR
