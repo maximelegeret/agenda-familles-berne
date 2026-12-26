@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-25T12:23+01:00",
+  "mis_a_jour": "2026-12-26T11:51+01:00",
   "sources": [
     {
       "nom": "Kornhausbibliotheken",
@@ -9,7 +9,7 @@
     {
       "nom": "Creaviva (Zentrum Paul Klee)",
       "ok": true,
-      "nb": 41
+      "nb": 44
     },
     {
       "nom": "MuseumsQuartier Bern",
@@ -24,7 +24,7 @@
     {
       "nom": "Bühnen Bern",
       "ok": true,
-      "nb": 6
+      "nb": 8
     },
     {
       "nom": "Berner Puppen Theater",
@@ -126,7 +126,7 @@
     {
       "id": "regulier-punktli-spielzimmer",
       "titre": "Pünktli – Spielzimmer",
-      "debut": "2026-12-25T00:00",
+      "debut": "2026-12-26T00:00",
       "lieu_nom": "MüZe Muri-Gümligen (Thoracherhus)",
       "source": "MüZe Muri-Gümligen",
       "url_source": "https://www.mueze-muri-guemligen.ch/treffpunkt/puenktli/",
@@ -887,6 +887,81 @@
       "prix": "10–37 CHF",
       "inscription_requise": null,
       "categorie": "spectacle",
+      "type": "événement",
+      "repetition": "",
+      "ville": "Berne",
+      "licence": "",
+      "autres_sources": []
+    },
+    {
+      "id": "puppentheater-act74-202701091500",
+      "titre": "Ds Grimm Dings",
+      "debut": "2027-01-09T15:00",
+      "lieu_nom": "Berner Puppen Theater",
+      "source": "Berner Puppen Theater",
+      "url_source": "https://www.berner-puppentheater.ch/kinderprogramm/?act=74",
+      "description_courte": "Was ist wohl in der Kiste? Etwas Seltsames? Etwas Schreckliches, oder gar ein wertvoller Schatz?",
+      "fin": null,
+      "adresse": "Gerechtigkeitsgasse 31, 3011 Bern",
+      "latitude": null,
+      "longitude": null,
+      "age_min": 5,
+      "age_max": null,
+      "age_source": "fourni",
+      "age_texte": "Ab 5 Jahren",
+      "prix": "18–25 CHF",
+      "inscription_requise": null,
+      "categorie": "spectacle",
+      "type": "événement",
+      "repetition": "",
+      "ville": "Berne",
+      "licence": "",
+      "autres_sources": []
+    },
+    {
+      "id": "buehnenbern-schneekonigin-202701091600",
+      "titre": "Die Schneekönigin",
+      "debut": "2027-01-09T16:00",
+      "lieu_nom": "Stadttheater",
+      "source": "Bühnen Bern",
+      "url_source": "https://buehnenbern.ch/spielplan/programm/schneekonigin/",
+      "description_courte": "Kalt ist die Welt der Schneekönigin, und kalt ist ihr Herz. Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Herz ist durch einen Splitter des Teufelsspiegels kalt geworden –…",
+      "fin": null,
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "age_min": 8,
+      "age_max": null,
+      "age_source": "fourni",
+      "age_texte": "Ab 8 Jahren",
+      "prix": "10–37 CHF",
+      "inscription_requise": null,
+      "categorie": "spectacle",
+      "type": "événement",
+      "repetition": "",
+      "ville": "Berne",
+      "licence": "",
+      "autres_sources": []
+    },
+    {
+      "id": "kob-51598-202701091730",
+      "titre": "Autorenlesung «Die drei ??? – Spuk in Hollywood»",
+      "debut": "2027-01-09T17:30",
+      "lieu_nom": "Kornhausbibliothek",
+      "source": "Kornhausbibliotheken",
+      "url_source": "https://www.kob.ch/veranstaltung/autorenlesung-die-drei-spuk-in-hollywood/",
+      "description_courte": "Ein Knaller zum Jahresbeginn: die drei ??? kommen nach Bern! Am Vorabend der Golden-Globes-Verleihung rollen wir den roten Teppich aus für die drei Kultdetektive: Fritz Schaefer, ein junger…",
+      "fin": "2027-01-09T18:30",
+      "adresse": "",
+      "latitude": null,
+      "longitude": null,
+      "age_min": null,
+      "age_max": null,
+      "age_source": null,
+      "age_texte": "",
+      "prix": "inconnu",
+      "inscription_requise": null,
+      "categorie": "conte",
       "type": "événement",
       "repetition": "",
       "ville": "Berne",

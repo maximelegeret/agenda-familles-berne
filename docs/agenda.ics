@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261226T100000
 DTEND;TZID=Europe/Zurich:20261226T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14557-202612261000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261226T120000
 DTEND;TZID=Europe/Zurich:20261226T130000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612261200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261226T140000
 DTEND;TZID=Europe/Zurich:20261226T150000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612261400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -100,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:Tiergeschichten aus dem Naturlabor
 DTSTART;TZID=Europe/Zurich:20261226T140000
 DTEND;TZID=Europe/Zurich:20261226T144000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:mqb-tiergeschichten-aus-dem-naturlabor-202612261400@agenda-familles-be
  rne
 DESCRIPTION:Was für ein Theater in unserem Naturlabor! Das Forschungsteam
@@ -115,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261226T150000
 DTEND;TZID=Europe/Zurich:20261226T160000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:buehnenbern-schneekonigin-202612261500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -128,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:Tiergeschichten aus dem Naturlabor
 DTSTART;TZID=Europe/Zurich:20261226T153000
 DTEND;TZID=Europe/Zurich:20261226T161000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:mqb-tiergeschichten-aus-dem-naturlabor-202612261530@agenda-familles-be
  rne
 DESCRIPTION:Was für ein Theater in unserem Naturlabor! Das Forschungsteam
@@ -143,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261226T160000
 DTEND;TZID=Europe/Zurich:20261226T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612261600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -157,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20261226T180000
 DTEND;TZID=Europe/Zurich:20261226T190000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:buehnenbern-schneekonigin-202612261800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -170,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261227T100000
 DTEND;TZID=Europe/Zurich:20261227T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14557-202612271000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -185,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261227T120000
 DTEND;TZID=Europe/Zurich:20261227T130000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612271200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -199,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261227T140000
 DTEND;TZID=Europe/Zurich:20261227T150000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612271400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -213,7 +213,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261227T160000
 DTEND;TZID=Europe/Zurich:20261227T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612271600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -227,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261228T100000
 DTEND;TZID=Europe/Zurich:20261228T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14557-202612281000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -242,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261228T120000
 DTEND;TZID=Europe/Zurich:20261228T130000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612281200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -256,7 +256,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261228T140000
 DTEND;TZID=Europe/Zurich:20261228T150000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612281400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -270,7 +270,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261228T160000
 DTEND;TZID=Europe/Zurich:20261228T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612281600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -284,7 +284,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261229T100000
 DTEND;TZID=Europe/Zurich:20261229T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14557-202612291000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -299,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261229T140000
 DTEND;TZID=Europe/Zurich:20261229T150000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612291400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -313,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261229T160000
 DTEND;TZID=Europe/Zurich:20261229T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612291600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -327,7 +327,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261230T100000
 DTEND;TZID=Europe/Zurich:20261230T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14557-202612301000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -342,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261230T140000
 DTEND;TZID=Europe/Zurich:20261230T150000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612301400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -356,7 +356,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261230T160000
 DTEND;TZID=Europe/Zurich:20261230T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612301600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -370,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
 DTSTART;TZID=Europe/Zurich:20261231T100000
 DTEND;TZID=Europe/Zurich:20261231T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14557-202612311000@agenda-familles-berne
 DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
   in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
@@ -385,7 +385,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261231T120000
 DTEND;TZID=Europe/Zurich:20261231T130000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612311200@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -399,7 +399,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261231T140000
 DTEND;TZID=Europe/Zurich:20261231T150000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612311400@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -413,7 +413,7 @@ BEGIN:VEVENT
 SUMMARY:Winterbaum: Workshop Offenes Atelier
 DTSTART;TZID=Europe/Zurich:20261231T160000
 DTEND;TZID=Europe/Zurich:20261231T170000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:creaviva-14270-202612311600@agenda-familles-berne
 DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
  hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
@@ -427,7 +427,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T150000
 DTEND;TZID=Europe/Zurich:20270102T160000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:buehnenbern-schneekonigin-202701021500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -440,7 +440,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T180000
 DTEND;TZID=Europe/Zurich:20270102T190000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:buehnenbern-schneekonigin-202701021800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -453,7 +453,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270103T180000
 DTEND;TZID=Europe/Zurich:20270103T190000
-DTSTAMP:20261225T112355Z
+DTSTAMP:20261226T105141Z
 UID:buehnenbern-schneekonigin-202701031800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -461,5 +461,45 @@ DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz.
  e : Bühnen Bern\nhttps://buehnenbern.ch/spielplan/programm/schneekonigin/
 LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ds Grimm Dings
+DTSTART;TZID=Europe/Zurich:20270109T150000
+DTEND;TZID=Europe/Zurich:20270109T160000
+DTSTAMP:20261226T105141Z
+UID:puppentheater-act74-202701091500@agenda-familles-berne
+DESCRIPTION:Was ist wohl in der Kiste? Etwas Seltsames? Etwas Schreckliche
+ s\, oder gar ein wertvoller Schatz?\nSource : Berner Puppen Theater\nhttps
+ ://www.berner-puppentheater.ch/kinderprogramm/?act=74
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=74
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Schneekönigin
+DTSTART;TZID=Europe/Zurich:20270109T160000
+DTEND;TZID=Europe/Zurich:20270109T170000
+DTSTAMP:20261226T105141Z
+UID:buehnenbern-schneekonigin-202701091600@agenda-familles-berne
+DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
+ Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
+ z ist durch einen Splitter des Teufelsspiegels kalt geworden –…\nSourc
+ e : Bühnen Bern\nhttps://buehnenbern.ch/spielplan/programm/schneekonigin/
+LOCATION:Stadttheater
+URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Autorenlesung «Die drei ??? – Spuk in Hollywood»
+DTSTART;TZID=Europe/Zurich:20270109T173000
+DTEND;TZID=Europe/Zurich:20270109T183000
+DTSTAMP:20261226T105141Z
+UID:kob-51598-202701091730@agenda-familles-berne
+DESCRIPTION:Ein Knaller zum Jahresbeginn: die drei ??? kommen nach Bern! A
+ m Vorabend der Golden-Globes-Verleihung rollen wir den roten Teppich aus f
+ ür die drei Kultdetektive: Fritz Schaefer\, ein junger…\nSource : Kornh
+ ausbibliotheken\nhttps://www.kob.ch/veranstaltung/autorenlesung-die-drei-s
+ puk-in-hollywood/
+LOCATION:Kornhausbibliothek
+URL:https://www.kob.ch/veranstaltung/autorenlesung-die-drei-spuk-in-hollyw
+ ood/
 END:VEVENT
 END:VCALENDAR
