@@ -54,67 +54,10 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Licht und Schatten: Kreativ verweilen Fünfliber-Werkstatt
-DTSTART;TZID=Europe/Zurich:20261231T100000
-DTEND;TZID=Europe/Zurich:20261231T170000
-DTSTAMP:20261231T115940Z
-UID:creaviva-14557-202612311000@agenda-familles-berne
-DESCRIPTION:Wir gestalten im Dezember ein Teelicht und ritzen feine Muster
-  in die schwarze Oberfläche. Dabei entstehen spannende Kontraste und übe
- rraschende Formen\, die im Zusammenspiel mit dem Licht zum… Täglich zwi
- schen 10:00–17:00 · Loft im Creaviva\nSource : Creaviva (Zentrum Paul K
- lee)\nhttps://zpk.org/de/kreativ-verweilen/licht-und-schatten
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/kreativ-verweilen/licht-und-schatten
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Winterbaum: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20261231T120000
-DTEND;TZID=Europe/Zurich:20261231T130000
-DTSTAMP:20261231T115940Z
-UID:creaviva-14270-202612311200@agenda-familles-berne
-DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
- hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
- en. Es beginnt zu schneien und mit etwas Salz entstehen… Atelier 1\nSour
- ce : Creaviva (Zentrum Paul Klee)\nhttps://zpk.org/de/workshop/winterbaum
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/winterbaum
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Winterbaum: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20261231T140000
-DTEND;TZID=Europe/Zurich:20261231T150000
-DTSTAMP:20261231T115940Z
-UID:creaviva-14270-202612311400@agenda-familles-berne
-DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
- hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
- en. Es beginnt zu schneien und mit etwas Salz entstehen… Atelier 1\nSour
- ce : Creaviva (Zentrum Paul Klee)\nhttps://zpk.org/de/workshop/winterbaum
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/winterbaum
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Winterbaum: Workshop Offenes Atelier
-DTSTART;TZID=Europe/Zurich:20261231T160000
-DTEND;TZID=Europe/Zurich:20261231T170000
-DTSTAMP:20261231T115940Z
-UID:creaviva-14270-202612311600@agenda-familles-berne
-DESCRIPTION:Eine Tanne steht mitten im Winterhimmel. Wir setzen sie als Sc
- hablone auf weisses Papier und lassen darüber blaue Aquarellfarben fliess
- en. Es beginnt zu schneien und mit etwas Salz entstehen… Atelier 1\nSour
- ce : Creaviva (Zentrum Paul Klee)\nhttps://zpk.org/de/workshop/winterbaum
-LOCATION:Creaviva\, Zentrum Paul Klee\, Monument im Fruchtland 3\, 3006 Be
- rn
-URL:https://zpk.org/de/workshop/winterbaum
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T150000
 DTEND;TZID=Europe/Zurich:20270102T160000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:buehnenbern-schneekonigin-202701021500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -127,7 +70,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270102T180000
 DTEND;TZID=Europe/Zurich:20270102T190000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:buehnenbern-schneekonigin-202701021800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -140,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270103T180000
 DTEND;TZID=Europe/Zurich:20270103T190000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:buehnenbern-schneekonigin-202701031800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -150,10 +93,22 @@ LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ds Grimm Dings
+DTSTART;TZID=Europe/Zurich:20270109T150000
+DTEND;TZID=Europe/Zurich:20270109T160000
+DTSTAMP:20270101T121905Z
+UID:puppentheater-act74-202701091500@agenda-familles-berne
+DESCRIPTION:Was ist wohl in der Kiste? Etwas Seltsames? Etwas Schreckliche
+ s\, oder gar ein wertvoller Schatz?\nSource : Berner Puppen Theater\nhttps
+ ://www.berner-puppentheater.ch/kinderprogramm/?act=74
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=74
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270109T160000
 DTEND;TZID=Europe/Zurich:20270109T170000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:buehnenbern-schneekonigin-202701091600@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -163,10 +118,37 @@ LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Autorenlesung «Die drei ??? – Spuk in Hollywood»
+DTSTART;TZID=Europe/Zurich:20270109T173000
+DTEND;TZID=Europe/Zurich:20270109T183000
+DTSTAMP:20270101T121905Z
+UID:kob-51598-202701091730@agenda-familles-berne
+DESCRIPTION:Ein Knaller zum Jahresbeginn: die drei ??? kommen nach Bern! A
+ m Vorabend der Golden-Globes-Verleihung rollen wir den roten Teppich aus f
+ ür die drei Kultdetektive: Fritz Schaefer\, ein junger…\nSource : Kornh
+ ausbibliotheken\nhttps://www.kob.ch/veranstaltung/autorenlesung-die-drei-s
+ puk-in-hollywood/
+LOCATION:Kornhausbibliothek
+URL:https://www.kob.ch/veranstaltung/autorenlesung-die-drei-spuk-in-hollyw
+ ood/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ds Grimm Dings
+DTSTART;TZID=Europe/Zurich:20270110T110000
+DTEND;TZID=Europe/Zurich:20270110T120000
+DTSTAMP:20270101T121905Z
+UID:puppentheater-act74-202701101100@agenda-familles-berne
+DESCRIPTION:Was ist wohl in der Kiste? Etwas Seltsames? Etwas Schreckliche
+ s\, oder gar ein wertvoller Schatz?\nSource : Berner Puppen Theater\nhttps
+ ://www.berner-puppentheater.ch/kinderprogramm/?act=74
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=74
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270110T150000
 DTEND;TZID=Europe/Zurich:20270110T160000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:buehnenbern-schneekonigin-202701101500@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -176,10 +158,25 @@ LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Munterbunt (Theater für die Allerjüngsten)
+DTSTART;TZID=Europe/Zurich:20270110T150000
+DTEND;TZID=Europe/Zurich:20270110T160000
+DTSTAMP:20270101T121905Z
+UID:schlachthaus-7608-202701101500@agenda-familles-berne
+DESCRIPTION:Zickzack. Gerade aus\, um die Kurve. Alles was es zum Leben br
+ aucht wird zusammengenäht\, getackert\, geheftet zu langen Streifen. Ein 
+ neuer Stoff aus Alltagshüllen\, den wir dann wiederum zu Wänden…\nSour
+ ce : Schlachthaus Theater\nhttps://www.schlachthaus.ch/de/programm/theater
+ -fuer-die-allerjuengsten-munterbunt-7607/?s=7608
+LOCATION:Schlachthaus Theater\, Rathausgasse 20/22\, 3011 Bern
+URL:https://www.schlachthaus.ch/de/programm/theater-fuer-die-allerjuengste
+ n-munterbunt-7607/?s=7608
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Die Schneekönigin
 DTSTART;TZID=Europe/Zurich:20270110T180000
 DTEND;TZID=Europe/Zurich:20270110T190000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:buehnenbern-schneekonigin-202701101800@agenda-familles-berne
 DESCRIPTION:Kalt ist die Welt der Schneekönigin\, und kalt ist ihr Herz. 
  Eines Tages taucht sie als Eiskristall vor Kays Fenster auf. Auch sein Her
@@ -189,11 +186,25 @@ LOCATION:Stadttheater
 URL:https://buehnenbern.ch/spielplan/programm/schneekonigin/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bilderbuchgeschichte mit Joachim Flach und Charly
+DTSTART;TZID=Europe/Zurich:20270112T150000
+DTEND;TZID=Europe/Zurich:20270112T153000
+DTSTAMP:20270101T121905Z
+UID:kob-25361-202701121500@agenda-familles-berne
+DESCRIPTION:Bilderbuchgeschichte mit Joachim Flach und Charly. Geeignet f
+ ür Kinder ab drei Jahren in Begleitung einer erwachsenen Person.\nSource 
+ : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/bilderbuchgeschic
+ hte-mit-joachim-flach/
+LOCATION:Bibliothek Worb
+URL:https://www.kob.ch/veranstaltung/bilderbuchgeschichte-mit-joachim-flac
+ h/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kunst entdecken mit Kleinkindern: Workshop Erste Schritte im Museu
  m
 DTSTART;TZID=Europe/Zurich:20270113T101500
 DTEND;TZID=Europe/Zurich:20270113T113000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:kmb-1300-202701131015@agenda-familles-berne
 DESCRIPTION:Ihr Kleinkind führt Sie an der Hand durch die Ausstellung. La
  ssen Sie sich auf eine neue Betrachtungsweise ein und entdecken Sie gemein
@@ -207,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:Pokémon Tauschbörse
 DTSTART;TZID=Europe/Zurich:20270113T140000
 DTEND;TZID=Europe/Zurich:20270113T160000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:mueze-pokemon-tauschboerse-13-01-2027-1400@agenda-familles-berne
 DESCRIPTION:Komm und schnapp sie dir!\nSource : MüZe Muri-Gümligen\nhttp
  s://www.mueze-muri-guemligen.ch/veranstaltungen/pokemon-tauschboerse-13-01
@@ -218,10 +229,48 @@ URL:https://www.mueze-muri-guemligen.ch/veranstaltungen/pokemon-tauschboer
  se-13-01-2027/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Märli-Zyt
+DTSTART;TZID=Europe/Zurich:20270113T141500
+DTEND;TZID=Europe/Zurich:20270113T144500
+DTSTAMP:20270101T121905Z
+UID:kob-16370-202701131415@agenda-familles-berne
+DESCRIPTION:Märchen und Geschichten in der Bibliothek\, für Kinder ab vi
+ er Jahren.\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltun
+ g/maerli-zyt/
+LOCATION:Bibliothek Münsingen
+URL:https://www.kob.ch/veranstaltung/maerli-zyt/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eine Geschichte für dich!
+DTSTART;TZID=Europe/Zurich:20270113T143000
+DTEND;TZID=Europe/Zurich:20270113T150000
+DTSTAMP:20270101T121905Z
+UID:kob-51086-202701131430@agenda-familles-berne
+DESCRIPTION:Eine Geschichte für dich – auf Türkisch\, Arabisch\, Kurdi
+ sch\, Persisch und Deutsch. Für Kinder ab drei Jahren. Programm: 13.01.20
+ 27 – Persisch/Deutsch 10.02.2027 – Kurdisch/Deutsch 10.03.2027 –…
+ \nSource : Kornhausbibliotheken\nhttps://www.kob.ch/veranstaltung/eine-ges
+ chichte-fuer-dich/
+LOCATION:Bibliothek Zollikofen
+URL:https://www.kob.ch/veranstaltung/eine-geschichte-fuer-dich/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ds Grimm Dings
+DTSTART;TZID=Europe/Zurich:20270113T150000
+DTEND;TZID=Europe/Zurich:20270113T160000
+DTSTAMP:20270101T121905Z
+UID:puppentheater-act74-202701131500@agenda-familles-berne
+DESCRIPTION:Was ist wohl in der Kiste? Etwas Seltsames? Etwas Schreckliche
+ s\, oder gar ein wertvoller Schatz?\nSource : Berner Puppen Theater\nhttps
+ ://www.berner-puppentheater.ch/kinderprogramm/?act=74
+LOCATION:Berner Puppen Theater\, Gerechtigkeitsgasse 31\, 3011 Bern
+URL:https://www.berner-puppentheater.ch/kinderprogramm/?act=74
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Geschichten vor Kunst: Workshop KunstSpatz
 DTSTART;TZID=Europe/Zurich:20270113T150000
 DTEND;TZID=Europe/Zurich:20270113T163000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:kmb-1305-202701131500@agenda-familles-berne
 DESCRIPTION:Freuen Sie sich auf lebhaft erzählte Geschichten vor Kunstwer
  ken\, gefolgt vom gemeinsamen Gestalten im Atelier. Der KunstSpatz platzie
@@ -234,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:Kinderkino
 DTSTART;TZID=Europe/Zurich:20270114T143000
 DTEND;TZID=Europe/Zurich:20270114T160000
-DTSTAMP:20261231T115940Z
+DTSTAMP:20270101T121905Z
 UID:mueze-kinderkino-14-01-2027-1430@agenda-familles-berne
 DESCRIPTION:Kommt vorbei für einen Nachmittag voller Fantasie im Kinderki
  no!\nSource : MüZe Muri-Gümligen\nhttps://www.mueze-muri-guemligen.ch/ve
@@ -243,5 +292,49 @@ LOCATION:MüZe Muri-Gümligen (Thoracherhus)\, Kranichweg 10\, 3074 Muri b
  ei Bern
 URL:https://www.mueze-muri-guemligen.ch/veranstaltungen/kinderkino-14-01-2
  027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cocoriki – Motordu
+DTSTART;TZID=Europe/Zurich:20270115T140000
+DTEND;TZID=Europe/Zurich:20270115T153000
+DTSTAMP:20270101T121905Z
+UID:kob-36545-202701151400@agenda-familles-berne
+DESCRIPTION:dès 8 ans\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/
+ veranstaltung/cocoriki-motordu/
+LOCATION:Kornhausbibliothek
+URL:https://www.kob.ch/veranstaltung/cocoriki-motordu/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cocoriki – Latulu
+DTSTART;TZID=Europe/Zurich:20270115T140000
+DTEND;TZID=Europe/Zurich:20270115T153000
+DTSTAMP:20270101T121905Z
+UID:kob-36534-202701151400@agenda-familles-berne
+DESCRIPTION:dès 6 ans\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/
+ veranstaltung/cocoriki-latulu/
+LOCATION:Kornhausbibliothek
+URL:https://www.kob.ch/veranstaltung/cocoriki-latulu/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cocoriki – Lilemoi 1
+DTSTART;TZID=Europe/Zurich:20270115T144500
+DTEND;TZID=Europe/Zurich:20270115T153000
+DTSTAMP:20270101T121905Z
+UID:kob-36531-202701151445@agenda-familles-berne
+DESCRIPTION:dès 4 ans\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/
+ veranstaltung/cocoriki-lilemoi/
+LOCATION:Kornhausbibliothek
+URL:https://www.kob.ch/veranstaltung/cocoriki-lilemoi/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cocoriki – Lilemoi 2
+DTSTART;TZID=Europe/Zurich:20270115T160000
+DTEND;TZID=Europe/Zurich:20270115T164500
+DTSTAMP:20270101T121905Z
+UID:kob-46404-202701151600@agenda-familles-berne
+DESCRIPTION:dès 4 ans\nSource : Kornhausbibliotheken\nhttps://www.kob.ch/
+ veranstaltung/cocoriki-lilemoi-2/
+LOCATION:Kornhausbibliothek
+URL:https://www.kob.ch/veranstaltung/cocoriki-lilemoi-2/
 END:VEVENT
 END:VCALENDAR
